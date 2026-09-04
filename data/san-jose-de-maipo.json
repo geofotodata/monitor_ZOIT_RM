@@ -1,0 +1,1114 @@
+{
+  "id": "san-jose-de-maipo",
+  "name": "San José de Maipo",
+  "subtitle": "Cajón del Maipo",
+  "hero": "Una lectura clara del avance territorial.",
+  "copy": "Consulta el plan de acción, sus responsables, la cobertura territorial y la gobernanza disponible para la ZOIT San José de Maipo.",
+  "period": "Trimestre 5",
+  "periodCopy": "julio — septiembre 2026",
+  "freshness": "Corte inicial de consulta: seguimiento aún no validado",
+  "mapFile": "zoit-san-jose-de-maipo.geojson",
+  "mapSource": "ZOIT San José de Maipo (1).kmz",
+  "mapArea": "483.009.261 m²",
+  "sourceHref": "https://www.subturismo.gob.cl/wp-content/uploads/2025/07/plan-de-accion-zoit-sjdm-2025-2-0-octubre3.pdf",
+  "sourceLabel": "Plan de acción oficial · Subsecretaría de Turismo",
+  "governanceDescription": "Entidades asociadas al plan y registro disponible de la Mesa Público-Privada ZOIT.",
+  "governanceSource": "Pestañas PA-V2 y Mesa",
+  "governanceNotice": "La fuente identifica entidades y totales de asistencia, pero no nombres, cargos ni datos de contacto de representantes.",
+  "actions": [
+    {
+      "id": 1,
+      "name": "Construir Refugio Tupungato",
+      "line": "Equipamiento e infra",
+      "owner": "Fundación Deporte Libre",
+      "indicator": "% de avance en construcción del refugio",
+      "goal": "100% al año 2",
+      "plannedVerifier": "Informe de avance de obra y registro fotográfico",
+      "plannedBudget": "$283.000.000",
+      "funding": "Gobierno Regional de Santiago",
+      "planned": [
+        "",
+        "100%",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 2,
+      "name": "Proyecto habilitación Parque Natural Mirador de Cóndores (planta turística)",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad (SECPLA)",
+      "indicator": "% de habilitación de infraestructura",
+      "goal": "Alcanzar el 100% de la infraestructura habilitada al Año 1",
+      "plannedVerifier": "Acta de recepción de obras y registro fotográfico",
+      "plannedBudget": "$135.000.000",
+      "funding": "Gobierno Regional de Santiago",
+      "planned": [
+        "100%",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 3,
+      "name": "Gestionar, diseñar y/o construir un mirador en la ruta G-25 (SOLANA)",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad (SECPLA) - MOP",
+      "indicator": "% de avance en el diseño y construcción",
+      "goal": "100% de al menos en alguno de estas etapas diseño y/o construcción entre el Año 1 y 4",
+      "plannedVerifier": "Informe de avance anual, acta de recepción de obra y registro fotográfico (1 por año)",
+      "plannedBudget": "s/p",
+      "funding": "Municipalidad",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 4,
+      "name": "Diseño y búsqueda de lugar para construcción de feria permanente para artesanos en San José de Maipo",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad (SECPLA)",
+      "indicator": "Etapas completadas en diseño y selección del lugar",
+      "goal": "Finalizar el diseño y propuesta de lugar para el Año 4",
+      "plannedVerifier": "Documentación de diseño y propuestas, informes de avance (1 por año)",
+      "plannedBudget": "$60.000.000",
+      "funding": "Gobierno Regional de Santiago",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 5,
+      "name": "Realizar gestiones ante la autoridad que corresponda, para estudiar una solución de accesibilidad universal de la pasarela del MNEM",
+      "line": "Equipamiento e infra",
+      "owner": "MOP – CONAF RM",
+      "indicator": "% estado de avance en instalación de la pasarela accesible",
+      "goal": "Completar la instalación y operatividad de la pasarela para el Año 4",
+      "plannedVerifier": "Informe de avance, acta de recepción y registro fotográfico (1 por año)",
+      "plannedBudget": "s/p",
+      "funding": "Gobierno Regional de Santiago",
+      "planned": [
+        "",
+        "33%",
+        "33%",
+        "34%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 6,
+      "name": "Habilitar oficina de información turística",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad (SECPLA- DIDECO)",
+      "indicator": "% estado de avance en la habilitación de la oficina",
+      "goal": "Lograr la habilitación completa de la oficina para el Año 4",
+      "plannedVerifier": "Registro fotográfico, acta de apertura o funcionamiento de la oficina (1 por año)",
+      "plannedBudget": "$162.000.000",
+      "funding": "Municipalidad - SUBDERE",
+      "planned": [
+        "",
+        "",
+        "50%",
+        "50%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 7,
+      "name": "Gestión para proyecto de diseño de punto de información turística de alta montaña en Baños Morales y Embalse El Yeso",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad/ Cámara de Turismo",
+      "indicator": "% estado de avance en el diseño del punto de información",
+      "goal": "Completar el diseño del punto de información para el Año 4",
+      "plannedVerifier": "Documento estado de avance de diseño (1 por año)",
+      "plannedBudget": "s/p",
+      "funding": "Municipalidad",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 8,
+      "name": "Desarrollo del Plan Maestro en San Gabriel a través del programa Pequeñas localidades de MINVU",
+      "line": "Equipamiento e infra",
+      "owner": "MINVU - Municipalidad (SECPLA)",
+      "indicator": "Avance en diseño e implementación del Plan Maestro",
+      "goal": "Finalizar el diseño y ejecutar la obra detonante para el Año 4",
+      "plannedVerifier": "Recepción final de la obra detonante y documentación con diseños integrados (año 4)",
+      "plannedBudget": "$1.300.000.000",
+      "funding": "MINVU",
+      "planned": [
+        "",
+        "",
+        "",
+        "100%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 9,
+      "name": "Diseño infraestructura inclusiva en el marco del proyecto “Modelo de desarrollo turístico inclusivo para personas con ceguera y baja visión”",
+      "line": "Equipamiento e infra",
+      "owner": "UTEM",
+      "indicator": "% estado de avance en la implementación del circuito",
+      "goal": "Implementar el circuito inclusivo al 100% al finalizar el primer año",
+      "plannedVerifier": "Registro fotográfico del Hito inaugural del circuito (año 1)",
+      "plannedBudget": "$130.000.000",
+      "funding": "Gobierno Regional de Santiago",
+      "planned": [
+        "100%",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 10,
+      "name": "Generar y consolidar la Marca Cajón del Maipo",
+      "line": "Promoción",
+      "owner": "Municipalidad SJM/ Consultora/ Cámara de Turismo",
+      "indicator": "Número de talleres realizados para la creación de la marca",
+      "goal": "Realizar al menos 8 (2 por año) talleres y aplicar la marca en la promoción al finalizar el año 4",
+      "plannedVerifier": "Informe de resultados y registro de talleres",
+      "plannedBudget": "$10.000.000",
+      "funding": "GORE",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 11,
+      "name": "Construir y fortalecer el relato turístico del destino Cajón del Maipo",
+      "line": "Promoción",
+      "owner": "Andes Santiago/ Organizaciones/ Municipalidad SJM",
+      "indicator": "Número de capacitaciones realizadas para el relato turístico",
+      "goal": "Ejecutar 2 capacitaciones por año durante 2 años (4 en total)",
+      "plannedVerifier": "Listado de asistencia y registros de cada capacitación",
+      "plannedBudget": "$14.500.000",
+      "funding": "Programa Andes Santiago/ Municipalidad",
+      "planned": [
+        "",
+        "",
+        "50%",
+        "50%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 12,
+      "name": "Propuesta de espacio público para estero el manzano, en el marco del proyecto “Programa de eco-conservación, restauración, educación y capacitación en ecosistemas ribereños de la cuenca del río Maipo”.",
+      "line": "Sustentabilidad",
+      "owner": "Fundación Sendero de Chile",
+      "indicator": "Nivel de avance en el desarrollo de la propuesta",
+      "goal": "Completar la propuesta de espacio público en un 100% al finalizar el año",
+      "plannedVerifier": "Informe final de la propuesta y documentación del espacio",
+      "plannedBudget": "$17.500.000",
+      "funding": "Gobierno Regional de Santiago",
+      "planned": [
+        "100%",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 13,
+      "name": "Gestión ante la autoridad correspondiente para estudio de saturación vial de distintas índoles",
+      "line": "Sustentabilidad",
+      "owner": "Municipio/MOP",
+      "indicator": "N° de estudio de saturación vial",
+      "goal": "Obtener el estudio de saturación vial para el año 4",
+      "plannedVerifier": "Actas de reuniones anual y documento final del estudio (año 4)",
+      "plannedBudget": "s/p",
+      "funding": "s/f",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 14,
+      "name": "Recopilar información de los tours operadores que operan en el M.N. El Morado",
+      "line": "Sustentabilidad",
+      "owner": "CONAF RM",
+      "indicator": "% de información recopilada anualmente",
+      "goal": "Recopilar a lo menos el 70% de los operadores turísticos estimados, que operan en el monumento",
+      "plannedVerifier": "Informe con base de datos recopiladas semestralmente (2 por año)",
+      "plannedBudget": "s/p",
+      "funding": "CONAF RM",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 15,
+      "name": "Desarrollar talleres de conciencia turística por UT a comunidad local y prestadores de servicios turísticos",
+      "line": "Sustentabilidad",
+      "owner": "Sernatur RM / Municipalidad",
+      "indicator": "Número de talleres realizados por unidad territorial",
+      "goal": "Realizar al menos 1 taller por unidad territorial al año",
+      "plannedVerifier": "Acta con listado de asistencia y registro fotográfico de cada taller",
+      "plannedBudget": "$2.000.000",
+      "funding": "Municipalidad / SERNATUR RM",
+      "planned": [
+        "",
+        "",
+        "50%",
+        "50%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 16,
+      "name": "Fortalecer el concepto del turismo en la ZOIT en Charlas EDAM de CONAF a los colegios",
+      "line": "Sustentabilidad",
+      "owner": "CONAF RM",
+      "indicator": "Número de charlas realizadas anualmente",
+      "goal": "Llevar a cabo 2 charlas al año durante 2 años",
+      "plannedVerifier": "Certificados de asistencia taller firmados por cada colegio",
+      "plannedBudget": "s/p",
+      "funding": "CONAF RM",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 17,
+      "name": "Diagnóstico de necesidades / inquietudes comunidad local",
+      "line": "Sustentabilidad",
+      "owner": "Municipalidad SJM",
+      "indicator": "Número de informes de diagnóstico realizados",
+      "goal": "Elaborar y entregar 1 informe de resultados por año",
+      "plannedVerifier": "Encuestas y análisis de percepción de turismo local",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 18,
+      "name": "Desarrollar talleres de turismo e interpretación ambiental para comunidad local",
+      "line": "Sustentabilidad",
+      "owner": "FUNDESO / Municipalidad SJM",
+      "indicator": "Número de talleres realizados por unidad territorial",
+      "goal": "Realizar al menos 1 taller por unidad territorial al año",
+      "plannedVerifier": "Listado de asistencia y registro fotográfico de cada taller",
+      "plannedBudget": "$2.000.000",
+      "funding": "Municipalidad/ GORE (FNDR)",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 19,
+      "name": "Calendarizar actividades de carácter patrimonial con perspectiva turística",
+      "line": "Sustentabilidad",
+      "owner": "Municipalidad SJM",
+      "indicator": "Número de actividades patrimoniales calendarizadas",
+      "goal": "Generar un calendario anual con al menos 2 actividades patrimoniales al año",
+      "plannedVerifier": "Piezas gráficas digitales y plan de difusión de actividades",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 20,
+      "name": "Catastros inmuebles patrimoniales",
+      "line": "Sustentabilidad",
+      "owner": "Municipalidad SJM/ SEREMI BBNN",
+      "indicator": "% estado de avance de inmuebles patrimoniales catastrados",
+      "goal": "Catastro 100% de todos los inmuebles patrimoniales en 2 años",
+      "plannedVerifier": "Ficha técnica detallada de cada inmueble catastrado",
+      "plannedBudget": "$2.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 21,
+      "name": "Postular a mejoramiento de paraderos con paneles fotovoltaicos (PMB)",
+      "line": "Sustentabilidad",
+      "owner": "Municipalidad SJM",
+      "indicator": "Cantidad de paraderos incluidos en la postulación",
+      "goal": "Completar la postulación con todos los paraderos seleccionados",
+      "plannedVerifier": "Documentos que acrediten postulación",
+      "plannedBudget": "$384.073.900",
+      "funding": "SUBDERE",
+      "planned": [
+        "",
+        "",
+        "100%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 22,
+      "name": "Desarrollar campaña comunicacional uso del agua en establecimientos turísticos y comunidad local",
+      "line": "Sustentabilidad",
+      "owner": "Aguas Andinas/ Municipalidad (DIDECO – MA) / Seremi Medio Ambiente",
+      "indicator": "Número de cápsulas de video creadas y difundidas",
+      "goal": "Crear y difundir 2 cápsulas informativas cada año durante 4 años",
+      "plannedVerifier": "Acta de registros de difusión de las cápsulas",
+      "plannedBudget": "$4.000.000",
+      "funding": "Aguas Andinas/ Seremi Medio Ambiente",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 23,
+      "name": "Desarrollar campaña educativa gestión de residuos",
+      "line": "Sustentabilidad",
+      "owner": "Municipalidad / Seremi Medio Ambiente",
+      "indicator": "Número de talleres educativos realizados",
+      "goal": "Realizar al menos 1 taller al año durante 4 años",
+      "plannedVerifier": "Listados de asistencia y registros fotográficos de cada taller",
+      "plannedBudget": "$800.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 24,
+      "name": "Desarrollar jornadas de limpieza y retiro de basura en puntos de interés turísticos",
+      "line": "Sustentabilidad",
+      "owner": "Municipalidad/ Sociedad Civil",
+      "indicator": "Número de jornadas de limpieza organizadas",
+      "goal": "Llevar a cabo al menos 1 jornada de limpieza cada año durante 4 años",
+      "plannedVerifier": "Registro fotográfico y reportes de actividades",
+      "plannedBudget": "$2.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 25,
+      "name": "Desarrollar Talleres de control de Chaqueta Amarilla",
+      "line": "Sustentabilidad",
+      "owner": "CONAF RM",
+      "indicator": "Número de talleres realizados",
+      "goal": "Realizar al menos 1 taller anual, previo a la temporada estival durante 4 años",
+      "plannedVerifier": "Listado de asistencia y registro fotográfico de cada taller",
+      "plannedBudget": "s/p",
+      "funding": "Municipalidad y CONAF RM",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 26,
+      "name": "Desarrollar charlas EDAM de la especie y su necesidad de conservación",
+      "line": "Sustentabilidad",
+      "owner": "CONAF RM/ SEREMI M.A.",
+      "indicator": "Número de charlas de concienciación realizadas",
+      "goal": "Incluir y documentar al menos 1 charla anual en el informe EDAM",
+      "plannedVerifier": "Certificados de charlas y reportes de asistencia",
+      "plannedBudget": "s/p",
+      "funding": "CONAF RM – SEREMI M.A.",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 27,
+      "name": "Instalar TOTEM (sistema CHRONOLOG o similar que permita la visitante captar fotos de puntos específicos",
+      "line": "Sustentabilidad",
+      "owner": "CONAF RM",
+      "indicator": "Número de tótems instalados en sitios estratégicos",
+      "goal": "Instalar 2 tótems (uno en Glaciar, uno en Laguna) al finalizar 4 años",
+      "plannedVerifier": "Registro fotográfico y acta de instalación de los tótems",
+      "plannedBudget": "s/p",
+      "funding": "CONAF – Municipalidad – SERNATUR MR",
+      "planned": [
+        "",
+        "",
+        "",
+        "100%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 28,
+      "name": "Identificar, clasificar y destacar productos turísticos por experiencias turísticas",
+      "line": "Desarrollo de productos",
+      "owner": "Universidad / Andes Santiago / Cámara de Turismo / Municipalidad",
+      "indicator": "Número de productos turísticos identificados y clasificados por experiencia",
+      "goal": "Identificar y clasificar al menos 4 productos turísticos en las UT durante los 4 años",
+      "plannedVerifier": "Informe final al año 4 de los productos turísticos identificados en las UT´s",
+      "plannedBudget": "s/p",
+      "funding": "Academia",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 29,
+      "name": "Creación de Ruta patrimonial casco histórico (vinculado a catastro acción 16)",
+      "line": "Desarrollo de productos",
+      "owner": "Municipalidad SJM/ Sociedad Civil / SEREMI BBNN",
+      "indicator": "Creación de una Ruta Patrimonial en el Casco Histórico",
+      "goal": "Completar el diseño e implementación de la Ruta Patrimonial para el Casco Histórico en 4 años",
+      "plannedVerifier": "Acta hita de inicio que oficialice la Ruta Patrimonial.",
+      "plannedBudget": "$2.000.000",
+      "funding": "Municipalidad – Bienes Nacionales",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 30,
+      "name": "Gestionar creación de “Ruta Escénica” para alguna de las rutas G-455; G-345; G-465; G-25",
+      "line": "Desarrollo de productos",
+      "owner": "MOP – SERNATUR RM - Municipalidad",
+      "indicator": "Un informe de gestión presentado para la declaración de Ruta Escénica",
+      "goal": "Lograr la declaración oficial de una Ruta Escénica para uno de los tramos propuestos en 4 años",
+      "plannedVerifier": "Resolución Exenta que declare o no el tramo como Ruta Escénica.",
+      "plannedBudget": "f/i",
+      "funding": "MOP",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 31,
+      "name": "Generar acciones para capacitar en torno a Patrimonio natural y cultural",
+      "line": "Capital humano",
+      "owner": "Andes STGO / Municipalidad / Academia",
+      "indicator": "Número de capacitaciones realizadas",
+      "goal": "Llevar a cabo 2 capacitaciones por año durante 4 años",
+      "plannedVerifier": "Llevar a cabo 2 capacitaciones por año durante 4 años",
+      "plannedBudget": "$3.500.000",
+      "funding": "Seremi de Las Culturas/ Andes Santiago/ Municipalidad",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": "",
+      "sourceWarning": "El medio de verificación del plan oficial reproduce la meta. Requiere validación (p. 25)."
+    },
+    {
+      "id": 32,
+      "name": "Convenios Municipalidad – Liceo – Servicios Turísticos locales (práctica profesional)",
+      "line": "Capital humano",
+      "owner": "Municipalidad SJM / Corporación",
+      "indicator": "Número de convenios formalizados",
+      "goal": "Formalizar al menos 1 convenio de práctica profesional en 2 años",
+      "plannedVerifier": "Copia del convenio firmado y registro de prácticas profesionales realizadas",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 33,
+      "name": "Convenio con Sercotec que participe y asegure su oficina en el territorio",
+      "line": "Capital humano",
+      "owner": "Municipalidad / SERCOTEC",
+      "indicator": "Estado del convenio",
+      "goal": "Realizar convenio entre la Municipalidad y SERCOTEC en 1 año",
+      "plannedVerifier": "Carta de compromiso de participación entre Municipalidad y SERCOTEC. Oficios o actas de trabajo equivalente.",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "",
+        "100%",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 34,
+      "name": "Programa de capacitación para prestadores de servicios turísticos.",
+      "line": "Capital humano",
+      "owner": "Municipalidad / Andes Santiago / Sernatur/ Cámara de Turismo",
+      "indicator": "Número de capacitaciones realizadas",
+      "goal": "Realizar 2 capacitaciones por año durante 4 años",
+      "plannedVerifier": "Registro fotográfico y listado de asistencia de cada capacitación",
+      "plannedBudget": "$1.500.000",
+      "funding": "Municipalidad / Andes Santiago",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 35,
+      "name": "Obtener la distinción de Turismo Municipal",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad de San José de Maipo",
+      "indicator": "Cumplimiento de criterios de distinción",
+      "goal": "Obtener la distinción de Turismo Municipal en 1 año",
+      "plannedVerifier": "Distinción emitida por SERNATUR",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "100%",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 36,
+      "name": "Operatividad de la Oficina de Información Turística Municipal durante toda la semana, incluido festivos.",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad de San José de Maipo",
+      "indicator": "Cumplimiento de días de operatividad semanal de la oficina",
+      "goal": "Lograr al menos el 70% de operatividad lunes a domingo, incluidos festivos, en 2 años",
+      "plannedVerifier": "Acta con Decreto Exento y registros de horarios",
+      "plannedBudget": "$28.800.000",
+      "funding": "Municipalidad SJM",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 37,
+      "name": "Conformar una “Mesa de Turismo Municipal” permanente en San José de Maipo y generar un plan de trabajo",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad de San José de Maipo/ Cámara de Turismo",
+      "indicator": "Número de sesiones realizadas por año",
+      "goal": "Realizar al menos 3 sesiones al año",
+      "plannedVerifier": "Decreto de conformación del comité y actas de sesiones",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "",
+        "33%",
+        "33%",
+        "34%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 38,
+      "name": "Conformar una “Mesa Técnica de Seguridad Turística para el destino Cajón del Maipo”",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad de San José de MAIPO / DPPC / SERNATUR RM",
+      "indicator": "Número de sesiones anuales",
+      "goal": "Realizar al menos 3 sesiones al año",
+      "plannedVerifier": "Actas de las sesiones con lista de asistencia y registro fotográfico",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 39,
+      "name": "Diseñar e implementar la actualización del PLADETUR",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Completar y aprobar el PLADETUR en un 100% en 3 años",
+      "goal": "Creación de PLADETUR",
+      "plannedVerifier": "Decreto Exento y documento del plan actualizado",
+      "plannedBudget": "$90.000.000",
+      "funding": "GORE",
+      "planned": [
+        "",
+        "33%",
+        "33%",
+        "34%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 40,
+      "name": "Incorporar turismo como eje estratégico en los instrumentos de planificación comunal (PLADECO, Plan municipal de cultura y GRD)",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Hacer mención del Turismo como un eje estratégico en los distintos instrumentos de planificación",
+      "goal": "Incluir el turismo como eje en el PLADECO, Plan Municipal de Cultura y GRD en un plazo de 4 años",
+      "plannedVerifier": "Documentos oficiales que incluyan el eje turismo",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 41,
+      "name": "Formular Plan de Manejo para Reserva Natural Municipal Humedal de Baños Morales y Mirador de Cóndores",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Porcentaje de avance en el diseño del Plan de Manejo",
+      "goal": "Completar el Plan de Manejo en al menos un 70% en 2 años",
+      "plannedVerifier": "Decreto Exento y documento del Plan de Manejo",
+      "plannedBudget": "$120.000.000",
+      "funding": "MEDIO AMBIENTE / GORE",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 42,
+      "name": "Generar una línea de base turística",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Catastro con servicios y atractivos turísticos",
+      "goal": "Completar el inventario de la planta turística del destino en 1 año",
+      "plannedVerifier": "Documento con el inventario de servicios y atractivos",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "50%",
+        "50%",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 43,
+      "name": "Diseñar un plan de seguridad comunal que aporte a los puntos críticos turísticos",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Cumplimiento del Plan de Seguridad",
+      "goal": "Plan de Seguridad aprobado en 2 años",
+      "plannedVerifier": "Documento del Plan de Seguridad",
+      "plannedBudget": "$1.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 44,
+      "name": "Generar un modeo en levantamiento y análisis de datos",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Modelo diseñado, implementado y operativo, realizando levantamiento y análisis de datos al menos 2 veces al año.",
+      "goal": "Realizar el levantamiento y análisis de datos al menos 2 veces por año a partir de su implementación (Plataforma de análisis de datos)",
+      "plannedVerifier": "Plataforma del sistema de análisis de datos diseñado e implementado en el territorio",
+      "plannedBudget": "s/p",
+      "funding": "Municipalidad",
+      "planned": [
+        "",
+        "33%",
+        "33%",
+        "34%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 45,
+      "name": "Proveer datos para el observatorio turístico implementado",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad / Academia / Sernatur/ Cámara de Turismo",
+      "indicator": "Cantidad de entregas de datos turísticos proporcionados al observatorio por año (Estado de avance de los datos)",
+      "goal": "Realizar al menos 4 entregas de datos turísticos anualmente durante los 4 años de la implementación.",
+      "plannedVerifier": "Registros de entrega de datos del observatorio público",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "",
+        "33%",
+        "33%",
+        "34%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 46,
+      "name": "Elaborar fichas diagnóstico de Atractivos Turísticos de la Comuna",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad/Sernatur/Guías de Turismo/Academia",
+      "indicator": "Número de fichas elaboradas en relación con el total de oferta",
+      "goal": "Contar con fichas de la totalidad de los atractivos turisticos en 4 años",
+      "plannedVerifier": "Documento consolidado con diagnóstico de atractivos turísticos",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "25%",
+        "25%",
+        "25%",
+        "25%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 47,
+      "name": "Elaborar nueva ordenanza municipal en Turismo Aventura y regular el uso público en las áreas protegidas comunales",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM / apoyo CONAF RM",
+      "indicator": "Numero de ordenanza municipal en turismo aventura",
+      "goal": "Aprobar la Ordenanza en Turismo Aventura en 2 años (final año 4)",
+      "plannedVerifier": "Decreto Exento y documento de la ordenanza",
+      "plannedBudget": "s/p",
+      "funding": "Municipalidad",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 48,
+      "name": "Elaborar ordenanza municipal en Servicios Turísticos",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Numero de ordenanza municipal en servicios turísticos",
+      "goal": "Aprobar la Ordenanza en Servicios Turísticos en 2 años (final año 4)",
+      "plannedVerifier": "Decreto Exento y documento de la ordenanza",
+      "plannedBudget": "s/p",
+      "funding": "Municipalidad",
+      "planned": [
+        "",
+        "50%",
+        "50%",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 49,
+      "name": "Incorporar el enfoque turístico a la ordenanza de medio ambiente",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Nivel de incorporación del turismo en la ordenanza ambiental",
+      "goal": "Incluir el enfoque turístico en la Ordenanza de Medio Ambiente en 1 año",
+      "plannedVerifier": "Decreto Exento y documento actualizado de la ordenanza",
+      "plannedBudget": "s/p",
+      "funding": "s/p",
+      "planned": [
+        "",
+        "",
+        "",
+        "100%"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 50,
+      "name": "Creación de ordenanza para Reserva natural municipal Humedal de Baños Morales y Mirador de Cóndores",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad SJM",
+      "indicator": "Numero de ordenanza municipal en Reserva natural municipal",
+      "goal": "Aprobar la Ordenanza Municipal para RENAMU y Mirador de Cóndores en 1 año",
+      "plannedVerifier": "Decreto Exento y documento de la ordenanza",
+      "plannedBudget": "$500.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "",
+        "100%",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    }
+  ],
+  "content": {
+    "governanceDescription": "Entidades asociadas al plan y registro disponible de la Mesa Público-Privada ZOIT.",
+    "governanceSource": "Pestañas PA-V2 y Mesa",
+    "governanceNotice": "La fuente identifica entidades y totales de asistencia, pero no nombres, cargos ni datos de contacto de representantes.",
+    "governanceEntities": [
+      {
+        "name": "Muni SJM - SECPLA",
+        "category": "9 acciones vinculadas"
+      },
+      {
+        "name": "Muni SJM - MEDIO AMBIENTE",
+        "category": "8 acciones vinculadas"
+      },
+      {
+        "name": "Muni SJM - DIDECO",
+        "category": "29 acciones vinculadas"
+      },
+      {
+        "name": "Muni SJM - OTROS",
+        "category": "4 acciones vinculadas"
+      },
+      {
+        "name": "DPPC",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "MOP",
+        "category": "4 acciones vinculadas"
+      },
+      {
+        "name": "SERNATUR",
+        "category": "6 acciones vinculadas"
+      },
+      {
+        "name": "CONAF RM",
+        "category": "7 acciones vinculadas"
+      },
+      {
+        "name": "MINVU",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "SEREMI BBNN",
+        "category": "2 acciones vinculadas"
+      },
+      {
+        "name": "SEREMI MA",
+        "category": "3 acciones vinculadas"
+      },
+      {
+        "name": "Andes Santiago",
+        "category": "4 acciones vinculadas"
+      },
+      {
+        "name": "SERCOTEC",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "Fund. Deporte Libre",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "Fundación Sendero de Chile",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "Fundeso",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "Cámara de Turismo",
+        "category": "6 acciones vinculadas"
+      },
+      {
+        "name": "Coorporación",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "UTEM",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "Consultora",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "Organizaciones",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "Aguas Andinas",
+        "category": "1 acción vinculada"
+      },
+      {
+        "name": "Sociedad civil",
+        "category": "2 acciones vinculadas"
+      },
+      {
+        "name": "Academia",
+        "category": "4 acciones vinculadas"
+      },
+      {
+        "name": "Guías de turismo",
+        "category": "1 acción vinculada"
+      }
+    ],
+    "governanceStats": [
+      {
+        "label": "Última sesión registrada",
+        "value": "15-10-2025",
+        "note": "Sesión N° 1"
+      },
+      {
+        "label": "Asistentes",
+        "value": "19",
+        "note": "12 hombres · 7 mujeres"
+      },
+      {
+        "label": "Entidades reportadas",
+        "value": "19",
+        "note": "15 públicas · 4 sociedad civil"
+      },
+      {
+        "label": "Compromisos",
+        "value": "4",
+        "note": "Ejecución no informada"
+      }
+    ],
+    "mapSource": "ZOIT San José de Maipo (1).kmz",
+    "mapArea": "483.009.261 m²"
+  },
+  "documents": [
+    {
+      "title": "Plan de acción oficial",
+      "href": "https://www.subturismo.gob.cl/wp-content/uploads/2025/07/plan-de-accion-zoit-sjdm-2025-2-0-octubre3.pdf",
+      "document_category": "general",
+      "note": "Fuente oficial del plan"
+    }
+  ],
+  "publication": {
+    "kind": "baseline",
+    "label": "Plan oficial · sin seguimiento validado"
+  }
+}

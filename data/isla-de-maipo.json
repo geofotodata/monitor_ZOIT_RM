@@ -1,0 +1,1020 @@
+{
+  "id": "isla-de-maipo",
+  "name": "Isla de Maipo",
+  "subtitle": "Isla de Maipo",
+  "hero": "Isla de Maipo proyecta su identidad rural y enoturística al 2030.",
+  "copy": "Explora las acciones, la cobertura territorial y la gobernanza propuesta para un desarrollo turístico sostenible e inclusivo.",
+  "period": "Horizonte 2030",
+  "periodCopy": "plan de cuatro años · septiembre 2025",
+  "freshness": "Corte inicial de consulta: seguimiento aún no validado",
+  "mapFile": "zoit-isla-de-maipo.geojson",
+  "mapSource": "Isla de Maipo (2).kmz",
+  "mapArea": "No informada en el archivo fuente",
+  "sourceHref": "https://www.subturismo.gob.cl/wp-content/uploads/2026/01/plan-de-accion-zoit-idm.pdf",
+  "sourceLabel": "Plan de acción oficial · Subsecretaría de Turismo",
+  "governanceDescription": "Composición y reglas propuestas para la Mesa Público-Privada responsable de gestionar, monitorear e implementar el plan.",
+  "governanceSource": "Plan de Acción · septiembre 2025",
+  "governanceNotice": "El plan declara 17 miembros iniciales y permite identificar 16 instituciones o roles. La diferencia se mantiene visible para no inventar un integrante.",
+  "actions": [
+    {
+      "id": 1,
+      "name": "Identificar y señalizar localidades de la comuna mediante la implementación de señalética turística.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad de Isla de Maipo SECPLA",
+      "indicator": "Nº de localidades señalizadas con estándares turísticos",
+      "goal": "4 localidades señalizadas",
+      "plannedVerifier": "Informe técnico con georreferenciació n + registro fotográfico",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 2,
+      "name": "Ejecutar un programa de reposición e instalación de alumbrado público en sectores turísticos clave.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad de Isla de Maipo / Gobierno Regional",
+      "indicator": "Nº de luminarias instaladas o repuestas",
+      "goal": "XX luminarias en las 4 UT",
+      "plannedVerifier": "Acta de recepción municipal + listado de puntos con coordenadas",
+      "plannedBudget": "2.600.000.000",
+      "funding": "FNDR - Transantiago - GORE",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 3,
+      "name": "Diseño de una obra detonante en el marco del Programa de Pequeñas Localidades.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad Isla de Maipo / Minvu",
+      "indicator": "Obra ejecutada con financiamiento adjudicado",
+      "goal": "1 obra detonante ejecutada",
+      "plannedVerifier": "Certificado de término de obra + resolución de financiamiento MPL",
+      "plannedBudget": "80.000.000",
+      "funding": "Serviu",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 4,
+      "name": "Ejecución o construcción la Plaza de la Promesa en Puntilla de Lonquén como espacio público de valor turístico.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad SECPLA",
+      "indicator": "% de avance del proyecto de habilitación",
+      "goal": "100% del diseño y habilitación ejecutado",
+      "plannedVerifier": "Plano de proyecto aprobado + acta de recepción",
+      "plannedBudget": "185.307.000",
+      "funding": "GORE FRIL",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 5,
+      "name": "Impulsar el Plan de Desarrollo Local (PPL) con énfasis en infraestructura turística.",
+      "line": "Equipamiento e infra",
+      "owner": "Minvu, Equipo PPL, Turismo",
+      "indicator": "Nº de iniciativas de infraestructura turística ejecutadas del PPL",
+      "goal": "3 iniciativas implementadas",
+      "plannedVerifier": "Informe de ejecución PPL + fichas técnicas",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 6,
+      "name": "Gestionar la adquisición, implementación o identificación de espacio para una nueva OIT Multipropósito definitiva para Turismo",
+      "line": "Equipamiento e infra",
+      "owner": "Minvu, Equipo PPL, Turismo",
+      "indicator": "Estado de habilitación del espacio para OIT",
+      "goal": "1 espacio OIT habilitado y operativo",
+      "plannedVerifier": "Convenio, fotografías y acta de puesta en marcha",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 7,
+      "name": "Adaptar la Biblioteca Pública 196 de Isla de Maipo para garantizar acceso universal.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad SECPLA",
+      "indicator": "% de avance en accesibilidad universal",
+      "goal": "100% de accesibilidad universal implementada",
+      "plannedVerifier": "Informe de accesibilidad + certificación SEC o SERVIU",
+      "plannedBudget": "PMI Cultura",
+      "funding": "SUBDERE, GORE RM",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 8,
+      "name": "Construcción anteproyecto del Centro Cultural Inalmew como espacio patrimonial y turístico.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad SECPLA",
+      "indicator": "Anteproyecto elaborado y validado técnicamente",
+      "goal": "1 anteproyecto entregado",
+      "plannedVerifier": "Carpeta técnica con planos, presupuesto y ficha FNDR",
+      "plannedBudget": "4.000.000",
+      "funding": "GORE / FNDR",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 9,
+      "name": "Construcción de baños públicos en el Casco Histórico para el uso de turistas y comunidad.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad SECPLA",
+      "indicator": "Nº de baños públicos instalados y operativos",
+      "goal": "2 módulos sanitarios habilitados",
+      "plannedVerifier": "Acta de recepción municipal + fotografías de obra",
+      "plannedBudget": "181.774.000",
+      "funding": "SUBDERE PMU / GORE FRIL",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 10,
+      "name": "Gestionar construcción e instalación de letreros o tótems de bienvenida en los principales accesos a la comuna.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad SECPLA",
+      "indicator": "Nº de letreros o tótems instalados",
+      "goal": "4 accesos con señalética de bienvenida",
+      "plannedVerifier": "Registro fotográfico + coordenadas de instalación",
+      "plannedBudget": "194.000.000",
+      "funding": "SUBDERE PMU / GORE FRIL",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 11,
+      "name": "Reponer y mejorar la señalética vial y peatonal con información turística clara y visible.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad SECPLA",
+      "indicator": "Nº de señales viales y peatonales mejoradas o instaladas",
+      "goal": "15 señales nuevas o mejoradas",
+      "plannedVerifier": "Informe técnico + ficha de diseño + geolocalización",
+      "plannedBudget": "30.000.000",
+      "funding": "GORE",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 12,
+      "name": "Construir una senda multipropósito en el sector de Villa Nevada para peatones y ciclistas.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad / GORE RM, SUBDERE, Red Latam. T. Deportivo, Privados",
+      "indicator": "Metros lineales de senda construida",
+      "goal": "X metros de senda multipropósito",
+      "plannedVerifier": "Acta de entrega + plano de obra ejecutada",
+      "plannedBudget": "50.000.000",
+      "funding": "GORE RM, SUBDERE, Red Latam. T. Deportivo, Privados",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 13,
+      "name": "Instalar bicicleteros en puntos estratégicos y servicios turísticos de la comuna.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad / GORE RM, SUBDERE, Red Latam. T. Deportivo, Privados",
+      "indicator": "Nº de bicicleteros instalados",
+      "goal": "10 bicicleteros instalados en servicios turísticos y espacios públicos",
+      "plannedVerifier": "Registro fotográfico + ubicación georreferenciada",
+      "plannedBudget": "300.000.000",
+      "funding": "GORE RM, SUBDERE, Red Latam. T. Deportivo, Privados",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 14,
+      "name": "Diseñar el proyecto de una ruta ciclística con enfoque deportivo y turístico post Panamericanos.",
+      "line": "Equipamiento e infra",
+      "owner": "Municipalidad / GORE RM, SUBDERE, Privados, otros",
+      "indicator": "Proyecto de ruta ciclística diseñado y aprobado",
+      "goal": "1 diseño entregado y gestionado para postulación",
+      "plannedVerifier": "Carpeta de diseño técnico + carta de intención o postulación",
+      "plannedBudget": "150.000.000",
+      "funding": "GORE RM, SUBDERE, Privados, otros",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 15,
+      "name": "Impulsar el posicionamiento de la Marca Turística “Isla de Maipo” como destino enoturístico, rural y patrimonial de referencia regional.",
+      "line": "Promoción",
+      "owner": "Municipalidad de Isla de Maipo",
+      "indicator": "Campañas de posicionamiento ejecutadas con imagen de marca validada",
+      "goal": "1 campaña anual con material gráfico y audiovisual difundido",
+      "plannedVerifier": "Registro de campaña, piezas gráficas, métricas en RRSS y sitio web",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 16,
+      "name": "Reactivar y consolidar la Fiesta del Paisaje como evento de identidad local y promoción turística.",
+      "line": "Promoción",
+      "owner": "Municipalidad de Isla de Maipo",
+      "indicator": "Nº de versiones realizadas con participación turística",
+      "goal": "1 versión anual con al menos 30 emprendimientos turísticos",
+      "plannedVerifier": "Programa oficial del evento + listado de participantes + difusión en medios",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 17,
+      "name": "Diseñar e implementar el “Hito 0” de los Juegos Panamericanos como espacio simbólico de proyección territorial y turística.",
+      "line": "Promoción",
+      "owner": "Municipalidad de Isla de Maipo",
+      "indicator": "Proyecto diseñado e implementado",
+      "goal": "1 hito turístico instalado e inaugurado",
+      "plannedVerifier": "Planos de diseño, acta de instalación, registro fotográfico",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 18,
+      "name": "Promover y visibilizar a los emprendedores turísticos en la web municipal y canales oficiales de difusión.",
+      "line": "Promoción",
+      "owner": "Municipalidad de Isla de Maipo",
+      "indicator": "Nº de emprendimientos turísticos visibilizados en canales oficiales",
+      "goal": "50 emprendimientos publicados en la web y redes sociales municipales",
+      "plannedVerifier": "Captura de pantalla de publicaciones + listado de emprendimientos visibilizados",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 19,
+      "name": "Gestionar la promoción del destino Isla de Maipo a través de la Oficina de Información Turística (OIT) del Gobierno Regional Metropolitano. *",
+      "line": "Promoción",
+      "owner": "Unidad de Turismo / Administración Municipal",
+      "indicator": "Nº de acciones de promoción ejecutadas a través de la OIT",
+      "goal": "4 acciones de promoción anuales a través de la OIT",
+      "plannedVerifier": "Informes de actividad de la OIT + registro fotográfico + medios de difusión",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 20,
+      "name": "Instalar letras volumétricas representativas en puntos de alto flujo como recurso fotográfico y de identidad visual del destino.",
+      "line": "Promoción",
+      "owner": "Municipalidad SECPLA",
+      "indicator": "Nº de letras volumétricas instaladas en puntos estratégicos",
+      "goal": "2 instalaciones con identidad visual y uso turístico",
+      "plannedVerifier": "Registro fotográfico, plano de ubicación y acta de instalación",
+      "plannedBudget": "S/P",
+      "funding": "GORE FRIL / PMU SUBDERE",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 21,
+      "name": "Diseñar e instalar mapas turísticos comunales en cuatro puntos estratégicos de alta circulación de visitantes.",
+      "line": "Promoción",
+      "owner": "Municipalidad SECPLA",
+      "indicator": "Nº de mapas turísticos instalados",
+      "goal": "4 mapas con diseño validado y contenido actualizado",
+      "plannedVerifier": "Registro fotográfico, ficha técnica y ubicación georreferenciada",
+      "plannedBudget": "S/P",
+      "funding": "GORE FRIL / PMU SUBDERE",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 22,
+      "name": "Centro de Educación Ambiental Inclusivo",
+      "line": "Sustentabilidad",
+      "owner": "Dgmao- Unidad de Medio Ambiente/ Comunicaciones/Corporación de Educación/ Dideco - Oficina de Discapacidad e inclusión/ Dirección de Seguridad Pública.",
+      "indicator": "Centro construido y habilitado al 100% al cuarto año",
+      "goal": "Acta de recepción municipal de obras y registro fotográfico oficial",
+      "plannedVerifier": "Listados de asistencia y fotografías.",
+      "plannedBudget": "$22.000.000",
+      "funding": "Privados, Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 23,
+      "name": "Vivero Municipal Productor de Especies Vegetales Nativas",
+      "line": "Sustentabilidad",
+      "owner": "DGMAO- Unidad de Medio Ambiente /SECPLA/DIDECO/Prodesal",
+      "indicator": "Cantidad de especies nativas producidas anualmente",
+      "goal": "Informes de producción del vivero",
+      "plannedVerifier": "Informe de producción",
+      "plannedBudget": "$30.000.000",
+      "funding": "CONAF/Privados/Municipalidad.",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 24,
+      "name": "Sistema de Reutilización de Señalización Vial de Isla de Maipo",
+      "line": "Sustentabilidad",
+      "owner": "Dirección de Transito / DOM / DGMAO- Unidad de Medio Ambiente/ Dideco/Comunicaciones",
+      "indicator": "Reducción de señalización enviada a disposición final / Cantidad de señaléticas reutilizadas por año",
+      "goal": "Reutilizar al menos 20 señaléticas anualmente",
+      "plannedVerifier": "Catastro de señalética actual en bodega municipal para reutilización",
+      "plannedBudget": "$12.000.000",
+      "funding": "MMA/GORE RM/Municipalidad.",
+      "planned": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 25,
+      "name": "Apoyar la gestión de la construcción del Plan Maestro de Manejo para el Humedal Urbano del Río Maipo",
+      "line": "Sustentabilidad",
+      "owner": "SECPLA / DGMAO",
+      "indicator": "Elaboración del documento y actividades de educación ambiental realizadas en el humedal.",
+      "goal": "Plan Maestro validado y al menos 5 actividades de educación ambiental ejecutadas antes de 2032.",
+      "plannedVerifier": "Fotografías y listados de asistencia.",
+      "plannedBudget": "200.000.000",
+      "funding": "GORE RM/ MMA/ Privados/ Municipalidad.",
+      "planned": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 26,
+      "name": "Plan de manejo de Arbolado Urbano",
+      "line": "Sustentabilidad",
+      "owner": "DGMAO – Unidad de Medio Ambiente /SECPLA.",
+      "indicator": "Catastro de arbolado urbano y propuesta de manejo",
+      "goal": "Catastro completo del arbolado y 1 plan de manejo implementado antes de 2029.",
+      "plannedVerifier": "Documento de catastro y propuesta de manejo",
+      "plannedBudget": "$380.000.000",
+      "funding": "MMA/ SUBDERE/ Gore RM/ Conaf/Privados/Universidades/ Municipalidad.",
+      "planned": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 27,
+      "name": "Electromovilidad en transporte público para Isla de Maipo",
+      "line": "Sustentabilidad",
+      "owner": "SECPLA / DGMAO – Unidad de Medio Ambiente/ Dirección de Tránsito /Comunicaciones/ Dideco/ Obras",
+      "indicator": "N° buses eléctricos funcionando en la comuna",
+      "goal": "5 buses eléctricos en funcionamiento con recorridos establecidos antes de 2032",
+      "plannedVerifier": "Fotografías y programación de recorridos",
+      "plannedBudget": "$600.000.000",
+      "funding": "GORE RM / Municipalidad",
+      "planned": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 28,
+      "name": "Diseñar e implementar un recorrido autoguiado por el Casco Histórico de Isla de Maipo, con enfoque patrimonial e interpretativo.",
+      "line": "Desarrollo de productos",
+      "owner": "Turismo Isla de Maipo",
+      "indicator": "Nº de recorridos diseñados y habilitados",
+      "goal": "1 recorrido implementado con señalética y material interpretativo",
+      "plannedVerifier": "Guía digital o física, señalética instalada, georreferenciación y registro fotográfico",
+      "plannedBudget": "100.000",
+      "funding": "Municipalidad Isla de Maipo",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 29,
+      "name": "“Catastro Patrimonio Cultural de Isla de Maipo”. Registrar, sistematizar y catastrar el patrimonio cultural material e inmaterial.",
+      "line": "Desarrollo de productos",
+      "owner": "Cultura y Turismo IDM",
+      "indicator": "Creación de catastro patrimonial material: sí/no Creación de catastro patrimonial inmaterial: sí/no",
+      "goal": "Archivo Excel con Catastro de patrimonio cultural material. Archivo Excel Catastro de patrimonio cultural inmaterial Documento de sistematización y registro. Registro fotográfico",
+      "plannedVerifier": "Documento del catastro, fichas patrimoniales, acta de validación comunal",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 30,
+      "name": "Actualizar el Plan de Desarrollo Turístico Comunal (PLADETUR) incorporando enfoques de sostenibilidad, innovación y articulación de experiencias.",
+      "line": "Desarrollo de productos",
+      "owner": "Municipalidad Isla de Maipo, Turismo, Fomento, MMAA, Cultura, Seguridad Pública, DOM, SECPLA, Jurídico, Rentas",
+      "indicator": "PLADETUR actualizado y aprobado",
+      "goal": "1 PLADETUR con actualización vigente y participativa",
+      "plannedVerifier": "Versión final del PLADETUR + acta de aprobación municipal",
+      "plannedBudget": "10.000.000",
+      "funding": "GORE, Privados, Subsecretaría de Turismo, Municipalidad Isla de Maipo",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 31,
+      "name": "Plan de Turismo Sustentable",
+      "line": "Desarrollo de productos",
+      "owner": "Unidad de Turismo / DGMAO - Unidad de Medio Ambiente / Oficina de Fomento Productivo / Dideco - Oficina de Discapacidad e Inclusión / Dirección de Seguridad Pública / Secpla / DOM / Jurídico",
+      "indicator": "Número de operadores turísticos capacitados en sustentabilidad / Documento de elaboración de Plan de Turismo Sustentable",
+      "goal": "Publicación del Plan de Turismo Sustentable",
+      "plannedVerifier": "Fotografías, listados de asistencia o certificados / Documento Plan de Turismo Sustentable",
+      "plannedBudget": "$80.000.000",
+      "funding": "GORE RM / SERNATUR / MMA / Privados / Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 32,
+      "name": "Promover la concientización sobre la implementación de Espacios Azules en servicios turísticos para mejorar el bienestar y la experiencia del visitante.",
+      "line": "Desarrollo de productos",
+      "owner": "Rancho La Esperanza / Municipalidad de Isla de Maipo, Inclusión, Privados, Academia",
+      "indicator": "Nº de servicios turísticos adheridos al concepto de Espacios Azules",
+      "goal": "10 servicios turísticos incorporan prácticas de bienestar y entorno saludable",
+      "plannedVerifier": "Declaración de compromiso, visitas técnicas, registros fotográficos",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 33,
+      "name": "Gestionar e implementar un programa de actividades deportivas- recreativas masivas con enfoque turístico y comunitario.",
+      "line": "Desarrollo de productos",
+      "owner": "Municipalidad Isla de Maipo / Deportes, Corporación de Educación, IND, Red Latam T. Deportivo, Privados, Sernatur",
+      "indicator": "Nº de actividades deportivas- recreativas realizadas",
+      "goal": "3 actividades anuales con participación comunitaria y turística",
+      "plannedVerifier": "Programación oficial, material de difusión, reportes post-evento",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 34,
+      "name": "Realizar un estudio jurídico para el uso turístico del borde río, asegurando la compatibilidad normativa y ambiental.",
+      "line": "Desarrollo de productos",
+      "owner": "Seremi de Bienes Nacionales y DOH",
+      "indicator": "Estudio jurídico elaborado",
+      "goal": "1 estudio técnico-jurídico entregado",
+      "plannedVerifier": "Informe jurídico, recomendaciones, presentación en sesión comunal o gobernanza",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 35,
+      "name": "Gestionar y ejecutar procesos de capacitación en temáticas de patrimonio local, dirigidas a actores turísticos y comunidad.",
+      "line": "Capital humano",
+      "owner": "SIGPA / Sernatur, Seremi Cultura, Municipalidad, Corporación Cultura IDM",
+      "indicator": "Nº de personas capacitada s",
+      "goal": "50 personas capacitadas en 2 talleres",
+      "plannedVerifier": "Listado de participantes, programa de capacitación, acta de ejecución",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 36,
+      "name": "Participar en congresos y encuentros turísticos para la actualización de conocimientos y fortalecimiento de redes.",
+      "line": "Capital humano",
+      "owner": "Municipalidad, Sernatur, Subsecretaría de Turismo / Gore RM, Seremi de Economía, Privados, Academias, otros",
+      "indicator": "Nº de encuentro s o congresos con participaci ón comunal",
+      "goal": "Participación en al menos 2 instancias anuales",
+      "plannedVerifier": "Certificados de participación, registro fotográfico, bitácora de aprendizajes",
+      "plannedBudget": "10.000.000",
+      "funding": "GORE RM, Municipalidad, Privados",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 37,
+      "name": "Coordinar instancias formativas sobre normativa de uso de suelo y criterios para el desarrollo de campings.",
+      "line": "Capital humano",
+      "owner": "Seremi Agricultura",
+      "indicator": "Nº de capacitaci ones realizadas",
+      "goal": "2 jornadas de formación con participación de emprendedores",
+      "plannedVerifier": "Programa de jornada, listado de asistencia, material de apoyo",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 38,
+      "name": "Capacitar a funcionarios municipales en formulación de proyectos y postulación a fondos FPA.",
+      "line": "Capital humano",
+      "owner": "Seremi MMAA, Unidad Medioambiente, Organizaciones Comunitarias",
+      "indicator": "Nº de funcionari os capacitad os",
+      "goal": "10 funcionarios capacitados en una capacitación FPA",
+      "plannedVerifier": "Certificados, programa de curso, lista de asistencia",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 39,
+      "name": "Impulsar y formalizar la asociatividad de guías de turismo de la comuna, promoviendo su registro y profesionalización.",
+      "line": "Capital humano",
+      "owner": "Privados, Municipalidad / Sernatur, Privados, Otras organizaciones",
+      "indicator": "Nº de guías organizad os y registrado s",
+      "goal": "1 agrupación conformada y 10 guías registrados en SERNATUR",
+      "plannedVerifier": "Registro de guías, acta de constitución, ficha SERNATUR",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 40,
+      "name": "Fomentar la conformación de una red de mujeres vinculadas al turismo, con enfoque de género y empoderamiento.",
+      "line": "Capital humano",
+      "owner": "Privados, Municipalidad / Casa de la Mujer, Sernatur, Prodemu, Sercotec, Corfo, Fosis",
+      "indicator": "Red conforma da y en funcionam iento",
+      "goal": "1 red activa con al menos 15 integrantes",
+      "plannedVerifier": "Acta de constitución, listado de integrantes, plan de actividades",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 41,
+      "name": "Consolidar la asociatividad de viñateros para fortalecer el desarrollo del enoturismo local.",
+      "line": "Capital humano",
+      "owner": "Municipalidad, Viñateros de Isla de Maipo / Seremi de Economía",
+      "indicator": "N° de viñateros asociados en instancia formal",
+      "goal": "1 agrupación con 5 o más viñas asociadas",
+      "plannedVerifier": "Acta de reunión de conformación, registro de socios y fotografías",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 42,
+      "name": "Establecer una Mesa de Turismo Técnico-Consultiva Comunal con representación de diversos actores públicos y privados.",
+      "line": "Capital humano",
+      "owner": "Municipalidad / Privados, Sernatur",
+      "indicator": "Mesa técnica conforma da y operativa",
+      "goal": "1 mesa técnico- consultiva con al menos 3 sesiones anuales",
+      "plannedVerifier": "Actas de reuniones, listado de participantes, convocatoria formal",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 43,
+      "name": "Organizar Fam Tours entre prestadores de servicios turísticos locales para fomentar la articulación de la oferta y el conocimiento mutuo.",
+      "line": "Capital humano",
+      "owner": "Municipalidad / Privados",
+      "indicator": "Nº de Fam Tours realizados",
+      "goal": "2 Fam Tours comunales organizados anualmente",
+      "plannedVerifier": "Programa de actividades, registro de asistentes, evaluación post- actividad",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 44,
+      "name": "Levantamiento de Información para el Emprendimiento Local",
+      "line": "Capital humano",
+      "owner": "Municipalidad de Isla de Maipo / Sercotec, Fosis, Corfo, Sence, Sercotec, PRODEMU, Privados",
+      "indicator": "Catastro de emprendi mientos elaborado",
+      "goal": "1 catastro actualizado con al menos 50 emprendimientos turísticos",
+      "plannedVerifier": "Base de datos, ficha de caracterización, documento de análisis",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 45,
+      "name": "Gestionar con la Seremi de Salud un canal único de contrapartes técnicas para facilitar los procesos de resolución sanitaria.",
+      "line": "Capital humano",
+      "owner": "Seremi de Salud",
+      "indicator": "Canal de coordinaci ón establecid o",
+      "goal": "1 canal de contacto definido y operativo",
+      "plannedVerifier": "Oficio de acuerdo, correo institucional oficializado, circular de funcionamiento",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 46,
+      "name": "Impulsar la reactivación de la Cámara de Comercio y Turismo de Isla de Maipo como plataforma de articulación y representación gremial.",
+      "line": "Capital humano",
+      "owner": "Municipalidad, Privados / Seremi de Economía",
+      "indicator": "Cámara reactivada y con plan de acción",
+      "goal": "1 directiva activa y ejecución de al menos 3 actividades anuales",
+      "plannedVerifier": "Acta de constitución, registro legal, plan de trabajo anual",
+      "plannedBudget": "S/P",
+      "funding": "Sercotec, GORE RM",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 47,
+      "name": "Coordinar una mesa técnica entre los sectores de agricultura y salud para resolver problemáticas sanitarias en zonas rurales con vocación turística.",
+      "line": "Capital humano",
+      "owner": "Municipalidad Isla de Maipo / Seremi Agricultura, Seremi Salud",
+      "indicator": "Mesa técnica intersecto rial conforma da",
+      "goal": "1 mesa operativa con reuniones semestrales y plan de acción",
+      "plannedVerifier": "Actas de sesiones, listado de participantes, acuerdos firmados",
+      "plannedBudget": "S/P",
+      "funding": "SFF",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    }
+  ],
+  "content": {
+    "governanceDescription": "Composición y reglas propuestas para la Mesa Público-Privada responsable de gestionar, monitorear e implementar el plan.",
+    "governanceSource": "Plan de Acción · septiembre 2025",
+    "governanceNotice": "El plan declara 17 miembros iniciales y permite identificar 16 instituciones o roles. La diferencia se mantiene visible para no inventar un integrante.",
+    "governanceEntities": [
+      {
+        "name": "Dirección Regional SERNATUR RM",
+        "category": "Presidencia"
+      },
+      {
+        "name": "I. Municipalidad de Isla de Maipo",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SEREMI de Economía",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SEREMI de Medio Ambiente",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SEREMI de Bienes Nacionales",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SEREMI MINVU (PPL)",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SERNATUR RM",
+        "category": "Servicio público"
+      },
+      {
+        "name": "Servicio del Patrimonio Cultural",
+        "category": "Servicio público"
+      },
+      {
+        "name": "Asociación de Campings de Isla de Maipo",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Mercadito de Agricultores",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Mercado de Artesanos",
+        "category": "Actor privado"
+      },
+      {
+        "name": "JJVV Las Parcelas",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Club de Ciclismo IDM",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Corporación de Cultura",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Rancho Esperanza",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Embajadora Marca Destino",
+        "category": "Actor privado"
+      }
+    ],
+    "governanceStats": [
+      {
+        "label": "Miembros iniciales",
+        "value": "17",
+        "note": "Cifra declarada en el plan"
+      },
+      {
+        "label": "Instituciones identificadas",
+        "value": "16",
+        "note": "Presidencia, servicios públicos y actores privados"
+      },
+      {
+        "label": "Periodicidad",
+        "value": "Semestral",
+        "note": "Convocatoria de la presidencia o equipo gestor"
+      },
+      {
+        "label": "Quórum",
+        "value": "50% + 1",
+        "note": "Mayoría absoluta para funcionar"
+      }
+    ],
+    "mapSource": "Isla de Maipo (2).kmz",
+    "mapArea": "No informada en el archivo fuente"
+  },
+  "documents": [
+    {
+      "title": "Plan de acción oficial",
+      "href": "https://www.subturismo.gob.cl/wp-content/uploads/2026/01/plan-de-accion-zoit-idm.pdf",
+      "document_category": "general",
+      "note": "Fuente oficial del plan"
+    }
+  ],
+  "publication": {
+    "kind": "baseline",
+    "label": "Plan oficial · sin seguimiento validado"
+  }
+}

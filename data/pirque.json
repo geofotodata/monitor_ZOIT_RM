@@ -1,0 +1,1079 @@
+{
+  "id": "pirque",
+  "name": "Pirque",
+  "subtitle": "Pirque",
+  "hero": "Pirque proyecta su desarrollo turístico al 2029.",
+  "copy": "Consulta las acciones, la cobertura territorial y la gobernanza propuesta para consolidar un destino sustentable e innovador.",
+  "period": "Horizonte 2029",
+  "periodCopy": "plan de cuatro años · septiembre 2025",
+  "freshness": "Corte inicial de consulta: seguimiento aún no validado",
+  "mapFile": "zoit-pirque.geojson",
+  "mapSource": "ZOIT PIRQUE (1).kmz",
+  "mapArea": "No informada en el archivo fuente",
+  "sourceHref": "https://www.subturismo.gob.cl/wp-content/uploads/2026/01/plan-de-accion-zoit-pirque.pdf",
+  "sourceLabel": "Plan de acción oficial · Subsecretaría de Turismo",
+  "governanceDescription": "Composición y reglas propuestas para la Mesa Público-Privada responsable de gestionar, monitorear e implementar el plan.",
+  "governanceSource": "Plan de Acción · septiembre 2025",
+  "governanceNotice": "La fuente identifica instituciones, no representantes personales. No se publican nombres individuales ni datos de contacto.",
+  "actions": [
+    {
+      "id": 1,
+      "name": "Generar letreros turísticos de madera que identifiquen negocios o lugares de la comuna",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de letreros",
+      "goal": "Al menos 40 letreros unitarios",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$202.000.000",
+      "funding": "GORE",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 2,
+      "name": "Desarrollar muros de bienvenida en las tres entradas de la comuna que permitan al visitante saber que ingresaron a Pirque",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de muros",
+      "goal": "Al menos 3 muros unitarios",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$74.990.492",
+      "funding": "SUBDERE",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 3,
+      "name": "Construcción Parque Concha y Toro",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de proyectos",
+      "goal": "Al menos 1 proyecto en el Parque",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$193.994.571",
+      "funding": "GORE-FRIL",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 4,
+      "name": "Habilitación de la Plaza Cristo Negro",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de proyectos",
+      "goal": "Al menos 1 proyecto en la Plaza",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$171.085.953",
+      "funding": "GORE-FRIL",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 5,
+      "name": "Estudio-Diseño Parque inundable Rio Clarillo",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de Estudios",
+      "goal": "Al menos 1 Estudio del Parque Inundable",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$4.500.000.000",
+      "funding": "GORE-FNDR",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 6,
+      "name": "Mejoramiento y construcción de Plaza cívica",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "Generación de proyecto",
+      "goal": "Al menos 1 proyecto en la Plaza",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$110.000.000",
+      "funding": "SUBDERE-PMU",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 7,
+      "name": "Elaborar proyecto de circuito comunal de sendas multipropósito",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "% de avance en el diseño y construcción",
+      "goal": "100% de al menos en alguno de estas etapas diseño y/o construcción entre el año 1 y 4",
+      "plannedVerifier": "Informe de avance anual, acta de recepción de obra y registro fotográfico",
+      "plannedBudget": "S/P",
+      "funding": "MOP",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 8,
+      "name": "Mejoramiento de la infraestructura del Pueblito de Artesano como polo de desarrollo turístico",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de proyectos",
+      "goal": "Al menos 2 proyectos de mejoramiento",
+      "plannedVerifier": "Informe de avance anual, acta de recepción de obra y registro fotográfico",
+      "plannedBudget": "$193.963.167",
+      "funding": "GORE-FRIL",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 9,
+      "name": "Mejoramiento del acceso del Parque Vicente Huidobro, Feria de Productores locales y Estadio Municipal.",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de proyectos",
+      "goal": "Al menos 3 proyectos de mejoramiento",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$202.000.000",
+      "funding": "GORE-FRIL",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 10,
+      "name": "Diseño y construcción de cocina comunitaria en la feria de productores locales",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "% de avance en el diseño y construcción",
+      "goal": "Al menos 1 diseño de Cocina Comunitaria",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$168.572.500",
+      "funding": "SUBDERE",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 11,
+      "name": "Revestir en madera barreras viales y barandas de puentes en las principales vías de la comuna",
+      "line": "Equipamiento e infra",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "% de avance en el diseño y construcción",
+      "goal": "Al menos un 75% de avance",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "S/P",
+      "funding": "MOP",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 12,
+      "name": "Turismo social con rutas y circuitos; Ferias emprendedores y Eventos turísticos.",
+      "line": "Promoción",
+      "owner": "SERNATUR, Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de eventos",
+      "goal": "Al menos 5 actividades anuales",
+      "plannedVerifier": "Registro fotográfico y audiovisual",
+      "plannedBudget": "$1.500.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 13,
+      "name": "Desarrollar un programa de anfitriones culturales locales que cuenten la historia de Pirque a visitantes",
+      "line": "Promoción",
+      "owner": "SERNATUR o SERPAT, Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de anfitriones capacitados",
+      "goal": "10 anfitriones capacitados y activos",
+      "plannedVerifier": "Asistencia y cumplimiento de las capacitaciones y registro de prestadores de Sernatur",
+      "plannedBudget": "S/P",
+      "funding": "Sernatur",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 14,
+      "name": "Identificar y promover nuevos atractivos turisticos dentro de la comuna con potencial (ej. cordillera, senderos, artesanía local)",
+      "line": "Promoción",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA, Oficina de comunicaciones",
+      "indicator": "N° de atractivos turisticos promocionados",
+      "goal": "3 nuevos atractivos turísticos incorporados a la oferta turística",
+      "plannedVerifier": "Material promocional, fichas técnicas",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 15,
+      "name": "Desarrollar campaña de difusión de la oferta turística de Pirque, a través del QR de la página web oficial de turismo en la oferta turística",
+      "line": "Promoción",
+      "owner": "Dirección SECPLA, Oficina de comunicaciones",
+      "indicator": "N° de adhesivo con el QR oficial de turismo",
+      "goal": "Entrega de al menos 400 adhesivo con el QR oficial de turismo",
+      "plannedVerifier": "Fotografías, acta de entrega",
+      "plannedBudget": "$1.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 16,
+      "name": "Realización de la Fiesta del Vino de Pirque",
+      "line": "Promoción",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de Fiesta del Vino",
+      "goal": "Realizar 1 Fiesta del Vino de Pirque cada año",
+      "plannedVerifier": "Registro fotográfico y audiovisual, OC",
+      "plannedBudget": "$60.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 17,
+      "name": "Elaboración de material de promoción turística de la comuna",
+      "line": "Promoción",
+      "owner": "Dirección SECPLA, Oficina de comunicaciones",
+      "indicator": "N° de materiales de promoción impresos",
+      "goal": "Al menos 2 materiales de promoción actualizados y/o impresos",
+      "plannedVerifier": "Archivos de diseño, OC",
+      "plannedBudget": "$3.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 18,
+      "name": "Confección escultura Caballo de Pirque",
+      "line": "Promoción",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "% de avance en el diseño y construcción",
+      "goal": "100% de al menos en alguno de estas etapas diseño y/o construcción al 1",
+      "plannedVerifier": "Registro fotográfico y audiovisual, OC",
+      "plannedBudget": "$80.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 19,
+      "name": "Desarrollar un ciclo de capacitación en conciencia turística y sustentabilidad en los establecimientos educaciones, juntas de vecinos y otras organizaciones de la comuna",
+      "line": "Sustentabilidad",
+      "owner": "Dirección SECPLA, Corporación de Pirque",
+      "indicator": "N° de talleres implementados y estudiantes participantes.",
+      "goal": "5 talleres al año, con al menos 100 estudiantes participantes",
+      "plannedVerifier": "Informes de actividades, listas de asistencia y registro fotográfico",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad, Corporación de Pirque",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 20,
+      "name": "Campaña en los servicios turisticos de concientización de uso responsable del agua",
+      "line": "Sustentabilidad",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA, Oficina M. Ambiente",
+      "indicator": "N° de campañas",
+      "goal": "Al menos 2 Campañas Anuales",
+      "plannedVerifier": "Registro de asistencia y fotográfico",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 21,
+      "name": "Convenio con MSUR, Programa de Reciclaje",
+      "line": "Sustentabilidad",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA, Oficina M. Ambiente",
+      "indicator": "N° de centros de reciclaje",
+      "goal": "Al menos 2 Centros de Reciclaje al año 4",
+      "plannedVerifier": "Cantidad de centros de reciclajes",
+      "plannedBudget": "$12.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 22,
+      "name": "Obtención de buses eléctricos para el trasporte de escolares",
+      "line": "Sustentabilidad",
+      "owner": "Corporación de Pirque, MSUR, Dirección SECPLA",
+      "indicator": "N° de buses eléctricos",
+      "goal": "4 buses eléctricos para el transporte de escolares",
+      "plannedVerifier": "Licitación pública, OC y registro fotográfico",
+      "plannedBudget": "$1.308.324.245",
+      "funding": "GORE-FNDR",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 23,
+      "name": "Obtención de buses eléctricos para el trasporte de la comunidad",
+      "line": "Sustentabilidad",
+      "owner": "Dirección SECPLA",
+      "indicator": "N° de buses eléctricos",
+      "goal": "4 buses eléctricos para el transporte de la comunidad",
+      "plannedVerifier": "Licitación pública, OC y registro fotográfico",
+      "plannedBudget": "$740.280.222",
+      "funding": "GORE-FNDR",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 24,
+      "name": "Obtención de buses eléctricos para organizaciones comunitarias",
+      "line": "Sustentabilidad",
+      "owner": "Dirección SECPLA",
+      "indicator": "N° de buses eléctricos",
+      "goal": "2 buses eléctricos para organizaciones sociales",
+      "plannedVerifier": "Licitación pública, OC y registro fotográfico",
+      "plannedBudget": "$862.385.348",
+      "funding": "GORE-FNDR",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 25,
+      "name": "Obtención de 8 camionetas eléctricas",
+      "line": "Sustentabilidad",
+      "owner": "Dirección SECPLA",
+      "indicator": "N° de camionetas eléctricas",
+      "goal": "8 camionetas eléctricas",
+      "plannedVerifier": "Licitación pública, OC y registro fotográfico",
+      "plannedBudget": "$507.598.784",
+      "funding": "GORE-FNDR",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 26,
+      "name": "Implementación de campaña de reciclaje y separación de la basura a nivel municipal y servicios turísticas",
+      "line": "Sustentabilidad",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA, Oficina M. Ambiente",
+      "indicator": "N° de campañas de reciclaje",
+      "goal": "Al menos 2 Campañas Anuales",
+      "plannedVerifier": "Registro de asistencia y fotográfico",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 27,
+      "name": "Identificar, clasificar y destacar productos turisticos por experiencias turísticas",
+      "line": "Desarrollo de productos",
+      "owner": "Universidad, Cámara de turismo, Municipalidad",
+      "indicator": "N° de productos turísticos identificados y clasificados por experiencia",
+      "goal": "Identificar y clasificar al menos 4 productos turísticos en las UT durante los 4 años (Ejemplo: Turismo Ecuestre)",
+      "plannedVerifier": "Informe final al año 4 de los productos turísticos identificados en las UT's",
+      "plannedBudget": "S/P",
+      "funding": "UTEM",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 28,
+      "name": "Diseñar e implementar una Ruta Completa de Experiencias Pirque, un circuito turístico que agrupe viñas, talleres de artesanía, productores gastronómicos y operadores de turismo activo en un mismo itinerario",
+      "line": "Desarrollo de productos",
+      "owner": "Municipalidad, Cámara de Turismo de Pirque",
+      "indicator": "N° de emprendimientos participantes.",
+      "goal": "Conseguir 12 emprendimientos articulados",
+      "plannedVerifier": "Actas de reunión y convenios de participación",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 29,
+      "name": "Diseñar e implementar una Ruta Completa de Experiencias Pirque, un circuito turístico que agrupe viñas, talleres de artesanía, productores gastronómicos y operadores de turismo activo en un mismo itinerario",
+      "line": "Desarrollo de productos",
+      "owner": "Municipalidad, Cámara de Turismo de Pirque",
+      "indicator": "N° de emprendimientos participantes.",
+      "goal": "Al menos 300 visitantes anuales",
+      "plannedVerifier": "Itinerario y mapa de ruta (impreso y digital)",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": "",
+      "sourceWarning": "Inconsistencia entre indicador de emprendimientos y meta de visitantes. Requiere validación del plan (p. 18)."
+    },
+    {
+      "id": 30,
+      "name": "Talleres de atención al cliente, conocimiento de productos locales, Idiomas",
+      "line": "Desarrollo de productos",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de talleres-actividades de capacitación y conocimientos de producto locales, idiomas",
+      "goal": "Llevar a cabo 1 capacitación al año durante 4 años",
+      "plannedVerifier": "Registro de asistencia a talleres de capacitación y conocimientos de producto locales, idiomas",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 31,
+      "name": "Implementar un sistema de gestión para registro y seguimiento de consultas turisticas",
+      "line": "Desarrollo de productos",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "N° de consultas registradas y respondidas",
+      "goal": "100% de consultas registradas y respondidas",
+      "plannedVerifier": "Informe de uso del sistema de gestión de registro",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 32,
+      "name": "Implementar un observatorio turístico digital para Pirque",
+      "line": "Desarrollo de productos",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "% de avance en la implementación del observatorio turístico digital",
+      "goal": "Implementar un observatorio turístico digital para Pirque durante los 4 años",
+      "plannedVerifier": "Informe técnico y sistema digital",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 33,
+      "name": "Generar acciones para capacitar en torno a patrimonio cultural y natural.",
+      "line": "Capital humano",
+      "owner": "Sernatur y Corporación de Santiago",
+      "indicator": "Número de capacitaciones realizadas",
+      "goal": "Llevar a cabo 2 capacitaciones al año durante 4 años",
+      "plannedVerifier": "N° de capacitaciones realizadas en el año",
+      "plannedBudget": "S/P",
+      "funding": "Sernatur y Corporación de Santiago",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 34,
+      "name": "Generar acciones para capacitar en portugués, inglés y/o temas turísticos",
+      "line": "Capital humano",
+      "owner": "Corporación de Santiago, Sence y Embajada de Brasil",
+      "indicator": "Número de capacitaciones realizadas",
+      "goal": "Llevar a cabo al menos 1 capacitación al año durante 4 años",
+      "plannedVerifier": "N° de capacitaciones realizadas en el año",
+      "plannedBudget": "S/P",
+      "funding": "Sence, Corporación de Santiago y Embajada de Brasil",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 35,
+      "name": "Firma de convenio con Sercotec que participe y asegure su oficina en el territorio",
+      "line": "Capital humano",
+      "owner": "Municipalidad, Sercotec",
+      "indicator": "Estado del convenio",
+      "goal": "Firmar un convenio entre la municipalidad y Sercotec en 1 año",
+      "plannedVerifier": "Carta de compromiso de participación entre Municipalidad y Sercotec",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad y Sercotec",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 36,
+      "name": "Implementar talleres de alfabetización digital orientados a adultos mayores, con foco en el uso de dispositivos móviles y navegación en aplicaciones turisticas.",
+      "line": "Capital humano",
+      "owner": "Sernatur y Corporación de Santiago",
+      "indicator": "N° de adultos mayores capacitados en herramientas digitales aplicadas al turismo",
+      "goal": "Al menos 100 adultos mayores capacitados en 4 años",
+      "plannedVerifier": "Listas de asistencia a talleres, encuestas de satisfacción, copias de materiales educativos",
+      "plannedBudget": "S/P",
+      "funding": "Sernatur, Corporación de Santiago",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 37,
+      "name": "Llevar a cabo asesorías para formalización de emprendimientos",
+      "line": "Capital humano",
+      "owner": "Municipalidad, Sernatur",
+      "indicator": "Número de emprendimientos turísticos formalizados en el registro de Sernatur",
+      "goal": "Aumentar en un 25% el N° de emprendimientos formalizados en los 2 primeros años",
+      "plannedVerifier": "Registro Sernatur",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad, Sernatur",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 38,
+      "name": "Generar operatividad constante de la Oficina de Turismo, de lunes a viernes, en un lugar fijo de la Comuna.",
+      "line": "Gestión y planificación",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "Cumplimiento de la operatividad de la oficina de lunes a viernes",
+      "goal": "100% operatividad de lunes a viernes de la Oficina.",
+      "plannedVerifier": "Al menos 1 persona contratada para tal efecto",
+      "plannedBudget": "$30.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 39,
+      "name": "Obtener la distinción de Turismo Municipal",
+      "line": "Gestión y planificación",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "Cumplimiento de criterios de distinción",
+      "goal": "Obtener la distinción de Turismo Municipal",
+      "plannedVerifier": "Distinción emitida por SERNATUR RM",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 40,
+      "name": "Modificar Reglamento Interno Municipal para que la Oficina de Turismo quede dentro de la Dirección de la SECPLA",
+      "line": "Gestión y planificación",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "Cumplimiento de la operatividad de la oficina de lunes a viernes",
+      "goal": "100% operatividad de lunes a viernes de la Oficina.",
+      "plannedVerifier": "Decreto del nuevo Reglamento",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 41,
+      "name": "Conformar la Gobernanza Turística",
+      "line": "Gestión y planificación",
+      "owner": "Oficina de Turismo Municipal, Cámara de Turismo",
+      "indicator": "Número de reuniones al año",
+      "goal": "Al menos 1 reunión público-privada al semestre",
+      "plannedVerifier": "Decreto de conformación",
+      "plannedBudget": "$1.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 42,
+      "name": "Conformar una Mesa Técnica de Seguridad Turística",
+      "line": "Gestión y planificación",
+      "owner": "Oficina de Turismo Municipal, Cámara de Turismo",
+      "indicator": "Número de reuniones al año",
+      "goal": "Al menos 1 reunión de la mesa técnica al semestre",
+      "plannedVerifier": "Decreto de conformación",
+      "plannedBudget": "$1.000.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 43,
+      "name": "Diseño e implemento de la herramienta de planificación PLADETUR",
+      "line": "Gestión y planificación",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "Completar y aprobar el PLADETUR en un 100 en 2 años",
+      "goal": "Creación de PLADETUR",
+      "plannedVerifier": "Decreto de aprueba PLADETUR",
+      "plannedBudget": "$26.400.000",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 44,
+      "name": "Ordenanza Turistica en fachada del polígono ZOIT",
+      "line": "Gestión y planificación",
+      "owner": "Oficina de Turismo Municipal, Dirección SECPLA",
+      "indicator": "Completar y aprobar la Ordenanza en un 100% en 3 años",
+      "goal": "Creación de la Ordenanza Municipal",
+      "plannedVerifier": "Decreto de la Ordenanza",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 45,
+      "name": "Compromiso en la agilización en la obtención de los permisos de Ordenamiento territorial",
+      "line": "Gestión y planificación",
+      "owner": "SECPLA Y MINVU",
+      "indicator": "Cantidad de permisos con IFC en 1 año",
+      "goal": "Obtención de 2 IFC en 1 año",
+      "plannedVerifier": "Resolución otorgada por MINVU",
+      "plannedBudget": "S/P",
+      "funding": "MINVU",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 46,
+      "name": "Participación en la localidad El Principal a través del programa Pequeñas localidades de MINVU",
+      "line": "Gestión y planificación",
+      "owner": "SECPLA Y MINVU",
+      "indicator": "Resolución Aprobación participación",
+      "goal": "Convenio Aprobado y Firmado",
+      "plannedVerifier": "Resolución otorgada por MINVU",
+      "plannedBudget": "S/P",
+      "funding": "MINVU",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 47,
+      "name": "Compromiso en reuniones periódicas de coordinación",
+      "line": "Gestión y planificación",
+      "owner": "SECPLA y M. Agricultura",
+      "indicator": "Cantidad de reuniones",
+      "goal": "Al menos 1 reunión al semestre",
+      "plannedVerifier": "Fotografía de las reuniones",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 48,
+      "name": "Elaboración convenio colaborativo entre ambas instituciones para agilizar los procesos",
+      "line": "Gestión y planificación",
+      "owner": "Municipalidad de Pirque y M. Bienes Nacionales",
+      "indicator": "Convenio firmado por ambas partes",
+      "goal": "100 roles al segundo año",
+      "plannedVerifier": "Decreto Aprueba Convenio",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "",
+        ""
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    },
+    {
+      "id": 49,
+      "name": "Compromiso en reuniones periódicas de coordinación",
+      "line": "Gestión y planificación",
+      "owner": "SECPLA Y Seremi de Salud",
+      "indicator": "Cantidad de reuniones",
+      "goal": "Al menos 1 reunión al semestre",
+      "plannedVerifier": "Fotografía de las reuniones",
+      "plannedBudget": "S/P",
+      "funding": "Municipalidad",
+      "planned": [
+        "Programada",
+        "Programada",
+        "Programada",
+        "Programada"
+      ],
+      "status": "Sin seguimiento",
+      "progress": ""
+    }
+  ],
+  "content": {
+    "governanceDescription": "Composición y reglas propuestas para la Mesa Público-Privada responsable de gestionar, monitorear e implementar el plan.",
+    "governanceSource": "Plan de Acción · septiembre 2025",
+    "governanceNotice": "La fuente identifica instituciones, no representantes personales. No se publican nombres individuales ni datos de contacto.",
+    "governanceEntities": [
+      {
+        "name": "Dirección Regional SERNATUR RM",
+        "category": "Presidencia"
+      },
+      {
+        "name": "I. Municipalidad de Pirque",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SEREMI de Economía",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SEREMI de Bienes Nacionales",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SEREMI MINVU",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SEREMI de Salud",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SUBDERE RM",
+        "category": "Servicio público"
+      },
+      {
+        "name": "Gobierno Regional",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SENCE",
+        "category": "Servicio público"
+      },
+      {
+        "name": "SERCOTEC RM",
+        "category": "Servicio público"
+      },
+      {
+        "name": "CONAF",
+        "category": "Servicio público"
+      },
+      {
+        "name": "Fundación Mercado Origen",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Pueblito de Artesanos de Pirque",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Viña Alyan",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Viña Haras de Pirque",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Viña Concha y Toro",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Museo Rural de Pirque",
+        "category": "Actor privado"
+      },
+      {
+        "name": "La Calma de Rita",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Casona El Cruceral",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Las Majadas",
+        "category": "Actor privado"
+      },
+      {
+        "name": "Cámara de Turismo, Gastronomía y Emprendedores",
+        "category": "Actor privado"
+      }
+    ],
+    "governanceStats": [
+      {
+        "label": "Integrantes iniciales",
+        "value": "21",
+        "note": "Presidencia, servicios públicos y actores privados"
+      },
+      {
+        "label": "Máximo indicado",
+        "value": "29",
+        "note": "Cifra conservada tal como aparece en el documento"
+      },
+      {
+        "label": "Periodicidad",
+        "value": "Semestral",
+        "note": "Convocatoria de la presidencia o equipo gestor"
+      },
+      {
+        "label": "Modalidad",
+        "value": "Presencial",
+        "note": "Quórum: mayoría absoluta"
+      }
+    ],
+    "mapSource": "ZOIT PIRQUE (1).kmz",
+    "mapArea": "No informada en el archivo fuente"
+  },
+  "documents": [
+    {
+      "title": "Plan de acción oficial",
+      "href": "https://www.subturismo.gob.cl/wp-content/uploads/2026/01/plan-de-accion-zoit-pirque.pdf",
+      "document_category": "general",
+      "note": "Fuente oficial del plan"
+    }
+  ],
+  "publication": {
+    "kind": "baseline",
+    "label": "Plan oficial · sin seguimiento validado"
+  }
+}
