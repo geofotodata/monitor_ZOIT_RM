@@ -1,7 +1,6 @@
 // Cambio UI: interactive public portals. Drafts and private storage never enter this client.
-import { statuses, statusClass, normalize, escapeHtml as esc, progressValue, safeHref, linkedActions, actorCategory, filterActions, groupActions } from './portal-model.js?v=20260909';
+import { statuses, statusClass, normalize, escapeHtml as esc, progressValue, safeHref, linkedActions, actorCategory, filterActions, groupActions, approvedPublicSummary } from './portal-model.js?v=20261230';
 const $ = (id) => document.getElementById(id);
-const api = 'https://monitor-zoit-rm-public-api.monitor-zoit-rm.workers.dev';
 const territoryId = document.body.dataset.territory;
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const num = (n) => Number(n).toLocaleString('es-CL');
@@ -78,9 +77,8 @@ function openAction(id) {
   const dialog=$('action-dialog');
   if(!dialog.open)previousActionUrl=location.href;
   $('dialog-code').textContent=code(action.id)+' / '+state.data.name;
-  const fields=[['Responsable',action.owner],['Indicador',action.indicator],['Meta',action.goal],['Medio de verificación planificado',action.plannedVerifier],['Verificador informado',action.existingVerifier],['Presupuesto planificado',action.plannedBudget],['Financiamiento',action.funding],['Presupuesto ejecutado informado',action.executedBudget],['Fuente de evidencia',action.evidenceSource]];
-  const documents=state.documents.filter(d=>Number(d.action_id)===action.id);
-  $('dialog-body').innerHTML=badge(action.status)+'<h2 id="dialog-title">'+esc(action.name)+'</h2><p class="dialog-line">'+esc(action.line)+'</p>'+progress(action)+'<dl class="detail-fields">'+fields.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+esc(value||'No informado en la fuente')+'</dd></div>').join('')+(Array.isArray(action.planned)&&action.planned.some(Boolean)?'<details class="detail-schedule"><summary>Programación y ejecución informadas</summary><div class="schedule-scroll"><table><thead><tr><th>Registro de la fuente</th>'+action.planned.map((_,i)=>'<th>Periodo '+(i+1)+'</th>').join('')+'</tr></thead><tbody><tr><th>Planificado</th>'+action.planned.map(v=>'<td>'+esc(v||'No informado')+'</td>').join('')+'</tr><tr><th>Logrado</th>'+action.planned.map((_,i)=>'<td>'+esc(action.achieved?.[i]||'No informado')+'</td>').join('')+'</tr></tbody></table></div></details>':'')+(action.notes?'<div class="note"><strong>Notas publicadas</strong><p>'+esc(action.notes)+'</p></div>':'')+'<section class="action-documents"><h3>Documentos de respaldo</h3>'+(documents.length?documents.map(d=>'<a href="'+safeHref(d.href)+'" target="_blank" rel="noreferrer">'+esc(d.title)+' ↗</a>').join(''):'<p>Aún no hay archivos publicados vinculados a esta acción. La descripción del medio de verificación no equivale a un archivo adjunto.</p>')+'</section><a class="text-link" href="'+safeHref(state.data.sourceHref)+'" target="_blank" rel="noreferrer">Consultar fuente del plan ↗</a>';
+  const fields=[['Responsable',action.owner],['Indicador',action.indicator],['Meta',action.goal],['Medio de verificación planificado',action.plannedVerifier],['Presupuesto planificado',action.plannedBudget],['Financiamiento',action.funding]];
+  $('dialog-body').innerHTML=badge(action.status)+'<h2 id="dialog-title">'+esc(action.name)+'</h2><p class="dialog-line">'+esc(action.line)+'</p>'+progress(action)+'<dl class="detail-fields">'+fields.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+esc(value||'No informado en la fuente')+'</dd></div>').join('')+(Array.isArray(action.planned)&&action.planned.some(Boolean)?'<details class="detail-schedule"><summary>Programación del plan</summary><div class="schedule-scroll"><table><thead><tr><th>Registro</th>'+action.planned.map((_,i)=>'<th>Año '+(i+1)+'</th>').join('')+'</tr></thead><tbody><tr><th>Planificado</th>'+action.planned.map(v=>'<td>'+esc(v||'No informado')+'</td>').join('')+'</tr>'+(state.data.publishedAt?'<tr><th>Logrado informado</th>'+action.planned.map((_,i)=>'<td>'+esc(action.achieved?.[i]||'No informado')+'</td>').join('')+'</tr>':'')+'</tbody></table></div></details>':'')+(action.sourceWarning?'<div class="note"><strong>Revisión de fuente</strong><p>'+esc(action.sourceWarning)+'</p></div>':'')+'<section class="action-documents"><h3>Seguimiento y evidencias</h3><p>La evidencia documental y los registros internos son de acceso autorizado. La ausencia de un avance publicado no implica que la acción no se haya realizado.</p></section><a class="text-link" href="'+safeHref(state.data.sourceHref)+'" target="_blank" rel="noreferrer">Consultar fuente oficial ↗</a>';
   $('copy-state').textContent='';
   const u=new URL(location.href);u.searchParams.set('accion',action.id);u.hash='acciones';history.replaceState(null,'',u);
   if(!dialog.open)dialog.showModal();
@@ -163,9 +161,8 @@ async function renderMap() {
   window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
   window.L.control.scale({imperial:false}).addTo(map);
   try {
-    let geojson,live=false;
-    try {if(!state.published?.publication?.map_published)throw Error('Sin cobertura publicada');geojson=await fetchJson(api+'/api/map?territory='+territoryId);live=true;}
-    catch {geojson=await fetchJson('../data/'+state.data.mapFile);}
+    const geojson=await fetchJson('../data/'+state.data.mapFile);
+    const live=false;
     const color=getComputedStyle(document.body).getPropertyValue('--territory').trim();
     const label=document.createElement('span');label.textContent='Límite ZOIT '+state.data.name;
     const layer=window.L.geoJSON(geojson,{style:{color,weight:3,fillColor:color,fillOpacity:.2}}).bindTooltip(label,{sticky:true}).addTo(map);
@@ -186,14 +183,10 @@ function navigation() {
   window.addEventListener('scroll',()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{let active=sections[0];sections.forEach(s=>{if(s.getBoundingClientRect().top<=180)active=s;});links.forEach(l=>{if(l.hash==='#'+active.id)l.setAttribute('aria-current','location');else l.removeAttribute('aria-current');});ticking=false;});},{passive:true});
 }
 async function loadPortal() {
-  const fallback=await fetchJson('../data/'+territoryId+'.json');state.data=fallback;
-  try {
-    const published=await fetchJson(api+'/api/territory?territory='+territoryId);
-    if(!Array.isArray(published.actions)||!published.actions.length)throw Error('Sin registros');
-    state.published=published;
-    state.data={...fallback,actions:published.actions,content:{...fallback.content,...published.content},documents:[...fallback.documents,...(published.documents||[]).map(d=>({...d,href:api+'/api/documents/'+encodeURIComponent(d.id),note:d.notes||'Documento publicado por el moderador'}))]};
-    $('publication-state').textContent='Publicación · '+new Intl.DateTimeFormat('es-CL',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santiago'}).format(new Date(published.publication.published_at));
-  } catch {$('publication-state').textContent='Copia pública de respaldo · última publicación no disponible';document.body.classList.add('is-fallback');}
+  state.data=await fetchJson('../data/'+territoryId+'.json');
+  const publication=await approvedPublicSummary(state.data,territoryId,fetchJson);
+  if(publication){state.data=publication;$('publication-state').textContent='Corte publicado · '+new Intl.DateTimeFormat('es-CL',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santiago'}).format(new Date(publication.publishedAt));}
+  else{$('publication-state').textContent=state.data.publication?.label||'Copia pública de consulta';document.body.classList.add('is-fallback');}
   state.actions=state.data.actions;state.documents=state.data.documents;
   const params=new URL(location.href).searchParams;
   const lines=[...new Set(state.actions.map(a=>a.line))];
