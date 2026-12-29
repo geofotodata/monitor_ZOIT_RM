@@ -1,5 +1,5 @@
 // Cambio UI: interactive public portals. Drafts and private storage never enter this client.
-import { statuses, statusClass, normalize, escapeHtml as esc, progressValue, safeHref, linkedActions, actorCategory, filterActions, groupActions } from './portal-model.js?v=20260909';
+import { statuses, statusClass, normalize, escapeHtml as esc, progressValue, safeHref, linkedActions, actorCategory, filterActions, groupActions, approvedPublicSummary } from './portal-model.js?v=20261230';
 const $ = (id) => document.getElementById(id);
 const territoryId = document.body.dataset.territory;
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -78,7 +78,7 @@ function openAction(id) {
   if(!dialog.open)previousActionUrl=location.href;
   $('dialog-code').textContent=code(action.id)+' / '+state.data.name;
   const fields=[['Responsable',action.owner],['Indicador',action.indicator],['Meta',action.goal],['Medio de verificación planificado',action.plannedVerifier],['Presupuesto planificado',action.plannedBudget],['Financiamiento',action.funding]];
-  $('dialog-body').innerHTML=badge(action.status)+'<h2 id="dialog-title">'+esc(action.name)+'</h2><p class="dialog-line">'+esc(action.line)+'</p>'+progress(action)+'<dl class="detail-fields">'+fields.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+esc(value||'No informado en la fuente')+'</dd></div>').join('')+(Array.isArray(action.planned)&&action.planned.some(Boolean)?'<details class="detail-schedule"><summary>Programación del plan</summary><div class="schedule-scroll"><table><thead><tr><th>Registro</th>'+action.planned.map((_,i)=>'<th>Año '+(i+1)+'</th>').join('')+'</tr></thead><tbody><tr><th>Planificado</th>'+action.planned.map(v=>'<td>'+esc(v||'No informado')+'</td>').join('')+'</tr></tbody></table></div></details>':'')+(action.sourceWarning?'<div class="note"><strong>Revisión de fuente</strong><p>'+esc(action.sourceWarning)+'</p></div>':'')+'<section class="action-documents"><h3>Seguimiento y evidencias</h3><p>La evidencia documental y los registros internos son de acceso autorizado. La ausencia de un avance publicado no implica que la acción no se haya realizado.</p></section><a class="text-link" href="'+safeHref(state.data.sourceHref)+'" target="_blank" rel="noreferrer">Consultar fuente oficial ↗</a>';
+  $('dialog-body').innerHTML=badge(action.status)+'<h2 id="dialog-title">'+esc(action.name)+'</h2><p class="dialog-line">'+esc(action.line)+'</p>'+progress(action)+'<dl class="detail-fields">'+fields.map(([label,value])=>'<div><dt>'+label+'</dt><dd>'+esc(value||'No informado en la fuente')+'</dd></div>').join('')+(Array.isArray(action.planned)&&action.planned.some(Boolean)?'<details class="detail-schedule"><summary>Programación del plan</summary><div class="schedule-scroll"><table><thead><tr><th>Registro</th>'+action.planned.map((_,i)=>'<th>Año '+(i+1)+'</th>').join('')+'</tr></thead><tbody><tr><th>Planificado</th>'+action.planned.map(v=>'<td>'+esc(v||'No informado')+'</td>').join('')+'</tr>'+(state.data.publishedAt?'<tr><th>Logrado informado</th>'+action.planned.map((_,i)=>'<td>'+esc(action.achieved?.[i]||'No informado')+'</td>').join('')+'</tr>':'')+'</tbody></table></div></details>':'')+(action.sourceWarning?'<div class="note"><strong>Revisión de fuente</strong><p>'+esc(action.sourceWarning)+'</p></div>':'')+'<section class="action-documents"><h3>Seguimiento y evidencias</h3><p>La evidencia documental y los registros internos son de acceso autorizado. La ausencia de un avance publicado no implica que la acción no se haya realizado.</p></section><a class="text-link" href="'+safeHref(state.data.sourceHref)+'" target="_blank" rel="noreferrer">Consultar fuente oficial ↗</a>';
   $('copy-state').textContent='';
   const u=new URL(location.href);u.searchParams.set('accion',action.id);u.hash='acciones';history.replaceState(null,'',u);
   if(!dialog.open)dialog.showModal();
@@ -184,8 +184,9 @@ function navigation() {
 }
 async function loadPortal() {
   state.data=await fetchJson('../data/'+territoryId+'.json');
-  $('publication-state').textContent=state.data.publication?.label||'Copia pública de consulta';
-  document.body.classList.add('is-fallback');
+  const publication=await approvedPublicSummary(state.data,territoryId,fetchJson);
+  if(publication){state.data=publication;$('publication-state').textContent='Corte publicado · '+new Intl.DateTimeFormat('es-CL',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santiago'}).format(new Date(publication.publishedAt));}
+  else{$('publication-state').textContent=state.data.publication?.label||'Copia pública de consulta';document.body.classList.add('is-fallback');}
   state.actions=state.data.actions;state.documents=state.data.documents;
   const params=new URL(location.href).searchParams;
   const lines=[...new Set(state.actions.map(a=>a.line))];
