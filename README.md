@@ -51,3 +51,14 @@ Una Zona de Interés Turístico es un instrumento de planificación integrada pa
 Consulta el [marco oficial de las ZOIT en la Subsecretaría de Turismo](https://www.subturismo.gob.cl/desarrollo-de-destinos-y-gestion-territorial/zonas-de-interes-turistico/) y el [Reglamento, Decreto N.º 30/2016](https://www.bcn.cl/leychile/navegar?idNorma=1097480).
 
 **Nuestro compromiso es hacer la información comprensible, trazable y útil para el territorio, sin sustituir las fuentes ni la responsabilidad de las instituciones que la generan.**
+
+## Borrador de revisión: monitor 2027 (29-12-2026)
+
+Esta rama es una propuesta de revisión, no una actualización del portal publicado.
+- Conserva los portales públicos por territorio y la portada regional. Las 146 fichas de referencia contienen datos oficiales y **sin seguimiento validado**; esto no equivale a cero ejecución.
+- Se retiran de las copias públicas los campos privados de evidencia, enlaces de Drive/planillas, notas de gestión y registros de ejecución sin validación. Se corrigen tres metas contrastadas con los PDF oficiales; se señalan dos inconsistencias de fuente para resolver con gobernanza.
+- La API pública anterior y el administrador están fuera del repositorio, en Workers de Cloudflare. La consulta de esta rama utiliza exclusivamente JSON estático revisable, no llama a esa API. No se modifica el Worker ni el enlace al administrador existente. Antes de integrar o publicar en producción hay que revisar sus rutas, autorización y almacenamiento, y sustituir el JSON por resúmenes explícitamente aprobados.
+- El nuevo administrador requiere identidad verificada por el servidor, permiso por territorio y almacenamiento privado. Roles: propietario (todas las ZOIT, administra accesos), moderador municipal (solo sus ZOIT), lector privado (solo evidencia de los territorios autorizados), público (solo resumen aprobado). Las ACL de Drive se administran por separado; nunca se comparten evidencias mediante enlaces públicos. No se almacenan correos, IDs de carpetas, secretos ni archivos de evidencia en este repositorio público.
+- El monitor privado debe mantener los años 1–4 y el acumulado. No convertir valores desconocidos en cero ni sumar metas no aditivas. Separa documento oficial y ejecución, y exige evidencia revisada para publicar una conclusión.
+- Verificación local: `python tests/check-public-data.py`, y `node --input-type=module --check < assets/portal.js` y `node --input-type=module --check < assets/regional-dashboard.js`.
+- Reversión: mantener `main` y los Workers vigentes; no fusionar esta rama hasta confirmar la migración de datos y la publicación autorizada. Los históricos públicos previos no se reescriben.
