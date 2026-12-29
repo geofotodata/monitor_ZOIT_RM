@@ -1,4 +1,4 @@
-import {statuses,statusClass,escapeHtml as esc,validPublicActions,summarizeRegions} from './portal-model.js?v=20260909';
+import {statuses,statusClass,escapeHtml as esc,validPublicActions,summarizeRegions,approvedPublicSummary} from './portal-model.js?v=20261230';
 const ids=['san-jose-de-maipo','pirque','isla-de-maipo'];
 const names=['San José de Maipo','Pirque','Isla de Maipo'];
 const $=id=>document.getElementById(id);
@@ -7,7 +7,7 @@ const state={regions:[],territory:'Todas',status:'Todas',mode:'count'};
 async function json(url){const r=await fetch(url,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(9000)});if(!r.ok)throw Error('Fuente no disponible');return r.json();}
 async function loadRegion(id,i){
   const base={id,name:names[i],actions:null,source:'unavailable',publishedAt:null};
-  try{const p=await json('./data/'+id+'.json');if(!validPublicActions(p.actions))throw Error('Resumen no válido');return {...base,actions:p.actions,source:'fallback'};}catch{return base;}
+  try{const p=await json('./data/'+id+'.json');if(!validPublicActions(p.actions))throw Error('Resumen no válido');const published=await approvedPublicSummary(p,id,json);return published?{...base,actions:published.actions,source:'live',publishedAt:published.publishedAt}:{...base,actions:p.actions,source:'fallback'};}catch{return base;}
 
 }
 const href=(id,status='Todas')=>'./'+id+'/'+(status==='Todas'?'':'?estado='+encodeURIComponent(status))+'#acciones';
@@ -35,7 +35,7 @@ function render(){
       <div class="regional-counts">${statuses.map(s=>`<a class="${state.status===s?'is-selected':''}" href="${href(r.id,s)}"><i class="${statusClass(s)}" aria-hidden="true"></i>${esc(s)} <b>${counts[s]}</b></a>`).join('')}</div></article>`;
   }).join('');
   $('regional-scale').textContent=state.mode==='percent'?'Cada barra representa el 100% de las acciones de su territorio.':'Escala común de recuentos: 0 a '+max+' acciones. Los territorios conservan su cantidad real.';
-  $('regional-source').textContent='Resumen de consulta a partir del plan oficial. No incluye registros internos ni evidencia; avance aún no validado.';
+  $('regional-source').textContent=state.regions.filter(r=>r.source==='live').length+' de 3 territorios con corte público compatible. No incluye registros internos ni evidencia. Los respaldos se identifican como seguimiento sin validar.';
 }
 export async function initRegionalDashboard(){
   $('regional-territory').addEventListener('change',e=>{state.territory=e.target.value;render();});
