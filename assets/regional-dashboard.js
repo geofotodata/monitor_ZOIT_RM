@@ -1,20 +1,19 @@
 import {statuses,statusClass,escapeHtml as esc,validPublicActions,summarizeRegions} from './portal-model.js?v=20260909';
 const ids=['san-jose-de-maipo','pirque','isla-de-maipo'];
 const names=['San José de Maipo','Pirque','Isla de Maipo'];
-const api='https://monitor-zoit-rm-public-api.monitor-zoit-rm.workers.dev';
 const $=id=>document.getElementById(id);
 const number=n=>Number(n).toLocaleString('es-CL',{maximumFractionDigits:1});
 const state={regions:[],territory:'Todas',status:'Todas',mode:'count'};
 async function json(url){const r=await fetch(url,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(9000)});if(!r.ok)throw Error('Fuente no disponible');return r.json();}
 async function loadRegion(id,i){
   const base={id,name:names[i],actions:null,source:'unavailable',publishedAt:null};
-  try{const p=await json(api+'/api/territory?territory='+id);if(!validPublicActions(p.actions))throw Error('Registros no válidos');return {...base,actions:p.actions,source:'live',publishedAt:p.publication?.published_at};}
-  catch{try{const p=await json('./data/'+id+'.json');if(!validPublicActions(p.actions))throw Error('Respaldo no válido');return {...base,actions:p.actions,source:'fallback'};}catch{return base;}}
+  try{const p=await json('./data/'+id+'.json');if(!validPublicActions(p.actions))throw Error('Resumen no válido');return {...base,actions:p.actions,source:'fallback'};}catch{return base;}
+
 }
 const href=(id,status='Todas')=>'./'+id+'/'+(status==='Todas'?'':'?estado='+encodeURIComponent(status))+'#acciones';
 function sourceLabel(r){
   if(r.source==='unavailable')return 'Datos no disponibles';
-  if(r.source==='fallback')return 'Copia de respaldo · publicación no disponible';
+  if(r.source==='fallback')return 'Plan oficial · seguimiento aún no validado';
   if(!r.publishedAt)return 'Versión publicada · fecha no disponible';
   const date=new Date(r.publishedAt);
   return Number.isNaN(date.getTime())?'Versión publicada · fecha no disponible':'Publicado: '+new Intl.DateTimeFormat('es-CL',{dateStyle:'medium',timeZone:'America/Santiago'}).format(date);
@@ -36,7 +35,7 @@ function render(){
       <div class="regional-counts">${statuses.map(s=>`<a class="${state.status===s?'is-selected':''}" href="${href(r.id,s)}"><i class="${statusClass(s)}" aria-hidden="true"></i>${esc(s)} <b>${counts[s]}</b></a>`).join('')}</div></article>`;
   }).join('');
   $('regional-scale').textContent=state.mode==='percent'?'Cada barra representa el 100% de las acciones de su territorio.':'Escala común de recuentos: 0 a '+max+' acciones. Los territorios conservan su cantidad real.';
-  $('regional-source').textContent=state.regions.filter(r=>r.source==='live').length+' de 3 territorios consultados en la publicación del administrador. '+(state.regions.some(r=>r.source!=='live')?'Las fuentes alternativas o no disponibles se identifican en cada fila.':'Solo contenido publicado; no incluye borradores.');
+  $('regional-source').textContent='Resumen de consulta a partir del plan oficial. No incluye registros internos ni evidencia; avance aún no validado.';
 }
 export async function initRegionalDashboard(){
   $('regional-territory').addEventListener('change',e=>{state.territory=e.target.value;render();});
