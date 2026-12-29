@@ -54,7 +54,9 @@ export function summarizeRegions(regions, territory='Todas') {
 // Explicit contract. Enable only after the deployed Worker has been checked against
 // this schema and anonymous requests are verified not to return private fields.
 export const PUBLIC_SUMMARY_SCHEMA = 'zoit-public-summary-v1';
-export const PUBLIC_SUMMARY_API = null;
+export const PUBLIC_LEGACY_SAFE_SCHEMA = 'zoit-public-legacy-safe-v1';
+const approvedSchemas=new Set([PUBLIC_SUMMARY_SCHEMA,PUBLIC_LEGACY_SAFE_SCHEMA]);
+export const PUBLIC_SUMMARY_API = 'https://monitor-zoit-rm-public-api.monitor-zoit-rm.workers.dev';
 const ownKeys = (object, allowed, required=allowed) => Boolean(object && typeof object==='object'&&!Array.isArray(object)&&Object.keys(object).every(k=>allowed.includes(k))&&required.every(k=>Object.hasOwn(object,k)));
 const safeMetric = value => value===null||value===''||(
   (typeof value==='number'||typeof value==='string')&&String(value).length<=12&&progressValue(value)!==null);
@@ -67,18 +69,21 @@ const publishedAt = value => typeof value==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\
 export function mergePublicSummary(baseline, payload, expectedTerritory) {
   if(!validPublicActions(baseline?.actions))throw Error('Catálogo oficial no disponible');
   if(!ownKeys(payload,['schema_version','territory','actions','content','documents','publication'])
-    ||payload.schema_version!==PUBLIC_SUMMARY_SCHEMA||payload.territory!==expectedTerritory
+    ||!approvedSchemas.has(payload.schema_version)||payload.territory!==expectedTerritory
     ||payload.content!==null||!Array.isArray(payload.documents)||payload.documents.length
     ||!Array.isArray(payload.actions)||!ownKeys(payload.publication,['published_at','action_count','map_published'])
-    ||!publishedAt(payload.publication.published_at)||typeof payload.publication.map_published!=='boolean'
+    ||!publishedAt(payload.publication.published_at)||payload.publication.map_published!==false
     ||payload.publication.action_count!==baseline.actions.length||payload.actions.length!==baseline.actions.length)
     throw Error('Versión pública no compatible');
   const ids=new Set(baseline.actions.map(a=>a.id)), approved=new Map();
-  const actionKeys=['id','status','achieved','progress'];
+  const metricKeys=['id','status','achieved','progress'];
+  const legacy=payload.schema_version===PUBLIC_LEGACY_SAFE_SCHEMA;
+  const actionKeys=legacy?[...metricKeys,'name','line','indicator','goal','planned']:metricKeys;
   for(const a of payload.actions){
     if(!ownKeys(a,actionKeys)||!Number.isInteger(a.id)||!ids.has(a.id)||approved.has(a.id)
       ||!statuses.includes(a.status)||!validProgress(a.progress)||!Array.isArray(a.achieved)||a.achieved.length!==4
-      ||!a.achieved.every(safeMetric))
+      ||!a.achieved.every(safeMetric)
+      ||(legacy&&(!['name','line','indicator','goal'].every(k=>typeof a[k]==='string')||!Array.isArray(a.planned)||a.planned.length!==4||!a.planned.every(v=>typeof v==='string'||v===null))))
       throw Error('Registro público no compatible');
     const progress=a.status==='Sin seguimiento'||a.progress===null||a.progress===''?'':String(a.progress);
     const achieved=a.achieved.map(v=>v===null?'':String(v));
@@ -90,7 +95,12 @@ export async function approvedPublicSummary(baseline,territory,fetchJson,endpoin
   if(endpoint===null)return null;
   try{
     const url=new URL(endpoint);if(url.protocol!=='https:'||url.username||url.password||url.search||url.hash)throw Error('Fuente no permitida');
+    url.pathname='/health';
+    const health=await fetchJson(url.toString());
+    if(!ownKeys(health,['status','schema_version','preview'],['status','schema_version'])||health.status!=='ok'||!approvedSchemas.has(health.schema_version)||health.preview===true)throw Error('Worker no validado');
     url.pathname='/api/territory';url.searchParams.set('territory',territory);
-    return mergePublicSummary(baseline,await fetchJson(url.toString()),territory);
+    const payload=await fetchJson(url.toString());
+    if(payload.schema_version!==health.schema_version)throw Error('Versión inconsistente');
+    return mergePublicSummary(baseline,payload,territory);
   }catch{return null;}
 }
