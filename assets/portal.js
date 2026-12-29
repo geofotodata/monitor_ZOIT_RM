@@ -1,5 +1,39 @@
 // Cambio UI: interactive public portals. Drafts and private storage never enter this client.
 import { statuses, statusClass, normalize, escapeHtml as esc, progressValue, safeHref, linkedActions, actorCategory, filterActions, groupActions, approvedPublicSummary } from './portal-model.js?v=20261230';
+// Public-only contract. No private table, usernames, contacts or verifiers.
+const CONTENT_SCHEMA='zoit-public-content-v1';
+const CONTENT_MODULES=['governance','coverage','sources'];
+const CONTENT_HOSTS=new Set(['gob.cl','sernatur.cl','www.sernatur.cl','bcn.cl','www.bcn.cl','leychile.cl','www.leychile.cl','conaf.cl','www.conaf.cl','sbap.cl','www.sbap.cl','diariooficial.cl','www.diariooficial.cl','sanjosedemaipo.cl','www.sanjosedemaipo.cl','mpirque.cl','www.mpirque.cl','islademaipo.cl','www.islademaipo.cl','municipalidadislademaipo.cl','www.municipalidadislademaipo.cl']);
+const contentObject=(v)=>!!v&&typeof v==='object'&&!Array.isArray(v);
+const contentKeys=(v,keys)=>contentObject(v)&&Object.keys(v).length===keys.length&&keys.every(k=>Object.hasOwn(v,k));
+const contentText=(v,max,required=false)=>typeof v==='string'&&v.length<=max&&(!required||v.trim()!=='')&&!/@|https?:\/\/|www\.|(?:\+?56\s*)?(?:\d[\s()\-]*){8,}|\b(?:RUT|RUN)\s*[:=]/i.test(v.replace(/\bDEXE\d{9}\b/gi,'').replace(/\b(?:\d{4}[-/]\d{2}[-/]\d{2}|\d{2}[-/]\d{2}[-/]\d{4})\b/g,''));
+const contentAreaText=v=>typeof v==='string'&&v.length<=100&&(/^\d[\d., ]*\s*(?:m²|m2|ha|km²|km2|hectáreas?)$/i.test(v)||contentText(v,100));
+const contentDate=v=>typeof v==='string'&&(v===''||(/^\d{4}-\d{2}-\d{2}$/.test(v)&&Number.isFinite(Date.parse(v))&&new Date(v).toISOString().slice(0,10)===v));
+const contentTimestamp=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?Z$/.test(v)&&Number.isFinite(Date.parse(v));
+function contentOfficialUrl(v,required=false){if(typeof v!=='string'||v.length>1500)return false;if(v==='')return !required;try{const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&!u.search&&!u.hash&&(u.hostname.endsWith('.gob.cl')||CONTENT_HOSTS.has(u.hostname));}catch{return false;}}
+function contentValid(m,d){
+ if(m==='governance')return contentKeys(d,['description','source','notice','entities'])&&contentText(d.description,1500)&&contentText(d.source,300)&&contentText(d.notice,1500)&&Array.isArray(d.entities)&&d.entities.length<=150&&d.entities.every(e=>contentKeys(e,['name','category'])&&contentText(e.name,180,true)&&contentText(e.category,120,true));
+ if(m==='coverage')return contentKeys(d,['sourceLabel','areaLabel','decree','sourceUrl','versionDate'])&&contentText(d.sourceLabel,300,true)&&contentAreaText(d.areaLabel)&&contentText(d.decree,300)&&contentOfficialUrl(d.sourceUrl)&&contentDate(d.versionDate);
+ if(m==='sources')return contentKeys(d,['sources'])&&Array.isArray(d.sources)&&d.sources.length<=100&&d.sources.every(e=>contentKeys(e,['title','url','organization','date'])&&contentText(e.title,250,true)&&contentText(e.organization,180,true)&&contentOfficialUrl(e.url,true)&&contentDate(e.date));
+ return false;
+}
+// Accept only a complete, separately reviewed module. Static official data is the fallback.
+async function approvedTerritoryContent(baseline,territory,fetchJson,endpoint='https://monitor-zoit-rm-public-api.monitor-zoit-rm.workers.dev'){
+ try{
+  const url=new URL(endpoint);if(url.protocol!=='https:'||url.username||url.password||url.search||url.hash)throw Error('Endpoint no permitido');
+  url.pathname='/api/content';url.searchParams.set('territory',territory);
+  const p=await fetchJson(url.toString());
+  if(!contentKeys(p,['schema_version','territory','modules','publishedAt'])||p.schema_version!==CONTENT_SCHEMA||p.territory!==territory||!contentObject(p.modules)||!contentObject(p.publishedAt)||Object.keys(p.modules).some(k=>!CONTENT_MODULES.includes(k))||Object.keys(p.publishedAt).length!==Object.keys(p.modules).length)throw Error('Contenido no compatible');
+  for(const [m,d] of Object.entries(p.modules)){if(!contentValid(m,d)||!contentTimestamp(p.publishedAt[m]))throw Error('Sección no compatible');}
+  const next={...baseline,content:{...baseline.content},documents:[...(baseline.documents||[])],editorial:p};
+  const g=p.modules.governance;
+  if(g){next.content.governanceEntities=g.entities;next.content.governanceDescription=g.description;next.content.governanceSource=g.source;next.content.governanceNotice=g.notice;}
+  const s=p.modules.sources;
+  if(s){const seen=new Set(next.documents.map(d=>d.href));for(const row of s.sources){if(!seen.has(row.url)){next.documents.push({title:row.title,href:row.url,document_category:'general',note:[row.organization,row.date].filter(Boolean).join(' · ')});seen.add(row.url);}}}
+  return next;
+ }catch{return baseline;}
+}
+
 const $ = (id) => document.getElementById(id);
 const territoryId = document.body.dataset.territory;
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -108,6 +142,8 @@ function fitNetwork() {
 function networkPath(x,y) {return 'M470,345 Q'+(x<470?400:540)+','+y+' '+x+','+y;}
 function renderActors() {
   const all=state.data.content.governanceEntities, categories=[...new Set(all.map(actorCategory))], entities=actorMatches();
+  if(all.length>40){state.actorView='directory';const btn=document.querySelector('[data-actor-view="network"]');if(btn){btn.disabled=true;btn.title='Para más de 40 entidades utiliza el directorio.';}}
+
   $('actor-filters').innerHTML=['Todas',...categories].map((c,i)=>'<button type="button" class="filter-chip '+(state.actorFilter===c?'selected':'')+'" data-actor-category="'+esc(c)+'" aria-pressed="'+(state.actorFilter===c)+'">'+(i?'<i class="tone-'+((i-1)%5)+'"></i>':'')+esc(c)+' <b>'+(c==='Todas'?all.length:all.filter(e=>actorCategory(e)===c).length)+'</b></button>').join('');
   $('actor-count').textContent=entities.length+' de '+all.length+' entidades · selecciona para explorar';
   if(!entities.some(e=>e.id===state.selectedActor))state.selectedActor=null;
@@ -133,6 +169,10 @@ function initGovernance() {
   $('governance-description').textContent=content.governanceDescription||'';
   $('governance-stats').innerHTML=(content.governanceStats||[]).map(s=>'<article><span>'+esc(s.label)+'</span><strong>'+esc(s.value)+'</strong><small>'+esc(s.note)+'</small></article>').join('');
   $('governance-notice').innerHTML='<strong>'+esc(content.governanceSource||'Fuente del plan')+'</strong><p>'+esc(content.governanceNotice||'Representantes personales no informados.')+'</p>';
+  if(state.data.editorial?.publishedAt?.governance){
+    const stamp=new Intl.DateTimeFormat('es-CL',{dateStyle:'medium',timeZone:'America/Santiago'}).format(new Date(state.data.editorial.publishedAt.governance));
+    const note=document.createElement('p');note.className='section-intro';note.textContent='Directorio actualizado · '+stamp+' · Las cifras de referencia corresponden al plan original; no representan asistencia ni membresía actual.';$('governance-stats').before(note);
+  }
   renderActors();
   new ResizeObserver(fitNetwork).observe($('network-viewport'));
   // Cambio UI: keyboard alternative to dragging; Enter keeps native node selection.
@@ -173,7 +213,18 @@ async function renderMap() {
     const content=state.data.content;
     $('map-source').textContent=live?(content.mapSource||state.data.mapSource):state.data.mapSource;
     $('map-area').textContent=live?(content.mapArea||state.data.mapArea):state.data.mapArea;
-    $('map-state').textContent=live?'Cobertura de la versión publicada':'Cobertura de respaldo · fuente versionada';
+    $('map-state').textContent='Geometría de referencia · fuente versionada';
+    const coverage=state.data.editorial?.modules?.coverage;
+    if(coverage){
+      const card=document.createElement('div'), title=document.createElement('h3'), meta=document.createElement('dl'), note=document.createElement('p');
+      card.className='source-note';title.textContent='Ficha territorial actualizada';note.textContent='Datos de referencia; no modifican el polígono ni acreditan un cambio legal de los límites.';
+      for(const [k,v] of [['Fuente de referencia',coverage.sourceLabel],['Área referencial',coverage.areaLabel],['Acto administrativo',coverage.decree],['Fecha de versión',coverage.versionDate]]){
+        if(v){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;meta.append(dt,dd);}
+      }
+      card.append(title,meta,note);
+      if(coverage.sourceUrl){const link=document.createElement('a');link.href=coverage.sourceUrl;link.target='_blank';link.rel='noreferrer';link.className='text-link';link.textContent='Consultar fuente oficial ↗';card.append(link);}
+      $('map-state').after(card);
+    }
     new ResizeObserver(()=>map.invalidateSize()).observe($('map'));
   } catch {map.remove();$('map').innerHTML='<div class="empty"><h3>Cobertura no disponible</h3><p>Recarga el portal para reintentar.</p></div>';$('map-state').textContent='No se pudo cargar la geometría.';}
 }
@@ -184,8 +235,9 @@ function navigation() {
 }
 async function loadPortal() {
   state.data=await fetchJson('../data/'+territoryId+'.json');
-  const publication=await approvedPublicSummary(state.data,territoryId,fetchJson);
-  if(publication){state.data=publication;$('publication-state').textContent='Corte publicado · '+new Intl.DateTimeFormat('es-CL',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santiago'}).format(new Date(publication.publishedAt));}
+  const [publication,editorial]=await Promise.all([approvedPublicSummary(state.data,territoryId,fetchJson),approvedTerritoryContent(state.data,territoryId,fetchJson)]);
+  state.data=editorial;
+  if(publication){state.data={...state.data,actions:publication.actions,publishedAt:publication.publishedAt};$('publication-state').textContent='Corte publicado · '+new Intl.DateTimeFormat('es-CL',{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santiago'}).format(new Date(publication.publishedAt));}
   else{$('publication-state').textContent=state.data.publication?.label||'Copia pública de consulta';document.body.classList.add('is-fallback');}
   state.actions=state.data.actions;state.documents=state.data.documents;
   const params=new URL(location.href).searchParams;
