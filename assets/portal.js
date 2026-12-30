@@ -212,14 +212,15 @@ async function renderMap() {
     $('map-opacity').oninput=(e)=>layer.setStyle({fillOpacity:Number(e.target.value)/100});
     const content=state.data.content;
     $('map-source').textContent=live?(content.mapSource||state.data.mapSource):state.data.mapSource;
-    $('map-area').textContent=live?(content.mapArea||state.data.mapArea):state.data.mapArea;
-    $('map-state').textContent='Geometría de referencia · fuente versionada';
+    const unverifiedCoverage=territoryId==='san-jose-de-maipo';
+    $('map-area').textContent=unverifiedCoverage?'Por validar':(live?(content.mapArea||state.data.mapArea):state.data.mapArea);
+    $('map-state').textContent=unverifiedCoverage?'Cobertura referencial · superficie y versión del polígono por validar':'Geometría de referencia · fuente versionada';
     const coverage=state.data.editorial?.modules?.coverage;
     if(coverage){
       const card=document.createElement('div'), title=document.createElement('h3'), meta=document.createElement('dl'), note=document.createElement('p');
       card.className='source-note';title.textContent='Ficha territorial actualizada';note.textContent='Datos de referencia; no modifican el polígono ni acreditan un cambio legal de los límites.';
       for(const [k,v] of [['Fuente de referencia',coverage.sourceLabel],['Área referencial',coverage.areaLabel],['Acto administrativo',coverage.decree],['Fecha de versión',coverage.versionDate]]){
-        if(v){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;meta.append(dt,dd);}
+        if(v&&(!unverifiedCoverage||!['Área referencial','Fecha de versión'].includes(k))){const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=k;dd.textContent=v;meta.append(dt,dd);}
       }
       card.append(title,meta,note);
       if(coverage.sourceUrl){const link=document.createElement('a');link.href=coverage.sourceUrl;link.target='_blank';link.rel='noreferrer';link.className='text-link';link.textContent='Consultar fuente oficial ↗';card.append(link);}
