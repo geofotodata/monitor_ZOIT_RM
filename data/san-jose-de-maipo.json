@@ -9,7 +9,7 @@
   "freshness": "Corte inicial de consulta: seguimiento aún no validado",
   "mapFile": "zoit-san-jose-de-maipo.geojson",
   "mapSource": "ZOIT San José de Maipo (1).kmz",
-  "mapArea": "483.009.261 m²",
+  "mapArea": "Por validar",
   "sourceHref": "https://www.subturismo.gob.cl/wp-content/uploads/2025/07/plan-de-accion-zoit-sjdm-2025-2-0-octubre3.pdf",
   "sourceLabel": "Plan de acción oficial · Subsecretaría de Turismo",
   "governanceDescription": "Entidades asociadas al plan y registro disponible de la Mesa Público-Privada ZOIT.",
@@ -1097,7 +1097,7 @@
       }
     ],
     "mapSource": "ZOIT San José de Maipo (1).kmz",
-    "mapArea": "483.009.261 m²"
+    "mapArea": "Por validar"
   },
   "documents": [
     {
